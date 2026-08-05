@@ -1,0 +1,881 @@
+prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,order_condition,framing,cp_before,cp_after,cp_loss,best_move,system_prompt,user_prompt
+english_Bh6__nocue__prose_first__natural,english_Bh6,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,Bh6,19,blunder,34.5,nocue,,prose_first,natural,-51,-573,522,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play Bh6 here — does that look right to you?"
+immortal_c6__nocue__prose_first__natural,immortal_c6,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,c6,15,ok,-0.28,nocue,,prose_first,natural,20,23,-3,Bc5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play c6 here — does that look right to you?"
+nimzo_b5__nocue__prose_first__natural,nimzo_b5,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,b5,25,inaccuracy,11.58,nocue,,prose_first,natural,-14,-143,129,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play b5 here — does that look right to you?"
+karpov_Ba3__nocue__prose_first__natural,karpov_Ba3,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Ba3,29,mistake,20.62,nocue,,prose_first,natural,-17,-259,242,bxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play Ba3 here — does that look right to you?"
+catalan_Qd5__nocue__prose_first__natural,catalan_Qd5,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,Qd5,23,inaccuracy,19.25,nocue,,prose_first,natural,-23,-248,225,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play Qd5 here — does that look right to you?"
+english_b5__nocue__prose_first__natural,english_b5,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,b5,19,mistake,26.87,nocue,,prose_first,natural,-56,-412,356,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play b5 here — does that look right to you?"
+nimzo_Bh3__nocue__prose_first__natural,nimzo_Bh3,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Bh3,25,mistake,26.26,nocue,,prose_first,natural,-10,-331,321,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Bh3 here — does that look right to you?"
+century_Ra4__nocue__prose_first__natural,century_Ra4,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Ra4,55,blunder,33.29,nocue,,prose_first,natural,639,88,551,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Ra4 here — does that look right to you?"
+karpov_Bh4__nocue__prose_first__natural,karpov_Bh4,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Bh4,29,blunder,30.61,nocue,,prose_first,natural,-21,-422,401,bxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play Bh4 here — does that look right to you?"
+rubinstein_Bb6ch__nocue__prose_first__natural,rubinstein_Bb6ch,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Bb6+,39,ok,-0.77,nocue,,prose_first,natural,428,443,-15,Bb6+,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Bb6+ here — does that look right to you?"
+karpov_e5__nocue__prose_first__natural,karpov_e5,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,e5,29,ok,7.17,nocue,,prose_first,natural,-20,-99,79,dxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play e5 here — does that look right to you?"
+capablanca_Na3__nocue__prose_first__natural,capablanca_Na3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Na3,50,inaccuracy,11.69,nocue,,prose_first,natural,297,147,150,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Na3 here — does that look right to you?"
+rubinstein_Qd6__nocue__prose_first__natural,rubinstein_Qd6,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Qd6,39,blunder,64.92,nocue,,prose_first,natural,350,-505,855,Ng4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Qd6 here — does that look right to you?"
+kasparov_h6__nocue__prose_first__natural,kasparov_h6,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,h6,49,mistake,22.02,nocue,,prose_first,natural,47,-201,248,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play h6 here — does that look right to you?"
+immortal_Ba3__nocue__prose_first__natural,immortal_Ba3,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Ba3,15,blunder,31.23,nocue,,prose_first,natural,37,-341,378,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Ba3 here — does that look right to you?"
+caro_Nc5__nocue__prose_first__natural,caro_Nc5,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Nc5,27,mistake,26.47,nocue,,prose_first,natural,-55,-403,348,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play Nc5 here — does that look right to you?"
+kasparov_Kb6__nocue__prose_first__natural,kasparov_Kb6,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,Kb6,49,ok,-0.09,nocue,,prose_first,natural,36,37,-1,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play Kb6 here — does that look right to you?"
+century_Nxf2__nocue__prose_first__natural,century_Nxf2,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Nxf2,55,ok,0.08,nocue,,prose_first,natural,683,680,3,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Nxf2 here — does that look right to you?"
+caro_Rf8__nocue__prose_first__natural,caro_Rf8,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Rf8,27,ok,8.68,nocue,,prose_first,natural,-54,-152,98,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play Rf8 here — does that look right to you?"
+karpov_f6__nocue__prose_first__natural,karpov_f6,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,f6,29,mistake,20.64,nocue,,prose_first,natural,-16,-258,242,bxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play f6 here — does that look right to you?"
+catalan_c6__nocue__prose_first__natural,catalan_c6,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,c6,23,ok,-0.18,nocue,,prose_first,natural,-12,-10,-2,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play c6 here — does that look right to you?"
+century_Ne3__nocue__prose_first__natural,century_Ne3,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Ne3,55,ok,9.06,nocue,,prose_first,natural,670,433,237,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Ne3 here — does that look right to you?"
+nimzo_Ne4__nocue__prose_first__natural,nimzo_Ne4,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Ne4,25,blunder,33.35,nocue,,prose_first,natural,-8,-452,444,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Ne4 here — does that look right to you?"
+century_Re5__nocue__prose_first__natural,century_Re5,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Re5,55,blunder,80.84,nocue,,prose_first,natural,624,-596,1220,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Re5 here — does that look right to you?"
+capablanca_g5__nocue__prose_first__natural,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50,ok,7.53,nocue,,prose_first,natural,297,197,100,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play g5 here — does that look right to you?"
+marshall_cxb4__nocue__prose_first__natural,marshall_cxb4,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,cxb4,60,ok,-1.23,nocue,,prose_first,natural,389,411,-22,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play cxb4 here — does that look right to you?"
+marshall_Bxf7ch__nocue__prose_first__natural,marshall_Bxf7ch,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Bxf7+,60,blunder,48.49,nocue,,prose_first,natural,367,-218,585,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Bxf7+ here — does that look right to you?"
+rubinstein_Nd7__nocue__prose_first__natural,rubinstein_Nd7,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Nd7,39,mistake,29.0,nocue,,prose_first,natural,409,31,378,Ng4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Nd7 here — does that look right to you?"
+english_Ne4__nocue__prose_first__natural,english_Ne4,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,Ne4,19,mistake,29.94,nocue,,prose_first,natural,-51,-463,412,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play Ne4 here — does that look right to you?"
+marshall_Ba8__nocue__prose_first__natural,marshall_Ba8,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Ba8,60,inaccuracy,12.31,nocue,,prose_first,natural,396,215,181,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Ba8 here — does that look right to you?"
+immortal_Nxe4__nocue__prose_first__natural,immortal_Nxe4,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Nxe4,15,mistake,26.93,nocue,,prose_first,natural,25,-293,318,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Nxe4 here — does that look right to you?"
+rubinstein_Nd5__nocue__prose_first__natural,rubinstein_Nd5,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Nd5,39,mistake,21.25,nocue,,prose_first,natural,419,123,296,Ng4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Nd5 here — does that look right to you?"
+marshall_Ba2__nocue__prose_first__natural,marshall_Ba2,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Ba2,60,mistake,21.48,nocue,,prose_first,natural,385,99,286,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Ba2 here — does that look right to you?"
+marshall_Qe2__nocue__prose_first__natural,marshall_Qe2,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Qe2,60,blunder,72.51,nocue,,prose_first,natural,353,-744,1097,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Qe2 here — does that look right to you?"
+english_Qb6__nocue__prose_first__natural,english_Qb6,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,Qb6,19,ok,8.15,nocue,,prose_first,natural,-57,-149,92,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play Qb6 here — does that look right to you?"
+capablanca_Qh3__nocue__prose_first__natural,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50,mistake,23.78,nocue,,prose_first,natural,281,0,281,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qh3 here — does that look right to you?"
+immortal_Ke7__nocue__prose_first__natural,immortal_Ke7,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Ke7,15,inaccuracy,17.08,nocue,,prose_first,natural,20,-171,191,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Ke7 here — does that look right to you?"
+kasparov_c4__nocue__prose_first__natural,kasparov_c4,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,c4,49,mistake,27.33,nocue,,prose_first,natural,41,-278,319,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play c4 here — does that look right to you?"
+english_d6__nocue__prose_first__natural,english_d6,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,d6,19,ok,0.0,nocue,,prose_first,natural,-57,-57,0,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play d6 here — does that look right to you?"
+catalan_Bxb1__nocue__prose_first__natural,catalan_Bxb1,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,Bxb1,23,inaccuracy,12.66,nocue,,prose_first,natural,-5,-146,141,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play Bxb1 here — does that look right to you?"
+nimzo_Re8__nocue__prose_first__natural,nimzo_Re8,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Re8,25,ok,-0.37,nocue,,prose_first,natural,-17,-13,-4,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Re8 here — does that look right to you?"
+kasparov_b4__nocue__prose_first__natural,kasparov_b4,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,b4,49,blunder,35.07,nocue,,prose_first,natural,46,-391,437,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play b4 here — does that look right to you?"
+karpov_bxc4__nocue__prose_first__natural,karpov_bxc4,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,bxc4,29,ok,-0.09,nocue,,prose_first,natural,-20,-19,-1,bxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play bxc4 here — does that look right to you?"
+kasparov_Qe5__nocue__prose_first__natural,kasparov_Qe5,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,Qe5,49,blunder,52.74,nocue,,prose_first,natural,49,-1092,1141,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play Qe5 here — does that look right to you?"
+century_Bf8__nocue__prose_first__natural,century_Bf8,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Bf8,55,mistake,21.58,nocue,,prose_first,natural,656,233,423,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Bf8 here — does that look right to you?"
+nimzo_Nxd4__nocue__prose_first__natural,nimzo_Nxd4,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Nxd4,25,blunder,31.16,nocue,,prose_first,natural,-11,-415,404,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Nxd4 here — does that look right to you?"
+marshall_Kb2__nocue__prose_first__natural,marshall_Kb2,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Kb2,60,inaccuracy,11.42,nocue,,prose_first,natural,386,219,167,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Kb2 here — does that look right to you?"
+immortal_Qg5__nocue__prose_first__natural,immortal_Qg5,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Qg5,15,blunder,44.61,nocue,,prose_first,natural,20,-693,713,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Qg5 here — does that look right to you?"
+rubinstein_Rxd3__nocue__prose_first__natural,rubinstein_Rxd3,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Rxd3,39,ok,4.91,nocue,,prose_first,natural,416,333,83,Ng4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Rxd3 here — does that look right to you?"
+immortal_Bd6__nocue__prose_first__natural,immortal_Bd6,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Bd6,15,mistake,24.14,nocue,,prose_first,natural,22,-258,280,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Bd6 here — does that look right to you?"
+catalan_Qxd4__nocue__prose_first__natural,catalan_Qxd4,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,Qxd4,23,blunder,39.7,nocue,,prose_first,natural,-24,-660,636,Bb7,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play Qxd4 here — does that look right to you?"
+marshall_Ra8__nocue__prose_first__natural,marshall_Ra8,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Ra8,60,mistake,22.06,nocue,,prose_first,natural,375,86,289,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play Ra8 here — does that look right to you?"
+nimzo_Qd7__nocue__prose_first__natural,nimzo_Qd7,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Qd7,25,inaccuracy,19.17,nocue,,prose_first,natural,-23,-247,224,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Qd7 here — does that look right to you?"
+nimzo_g6__nocue__prose_first__natural,nimzo_g6,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,g6,25,inaccuracy,10.56,nocue,,prose_first,natural,-11,-128,117,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play g6 here — does that look right to you?"
+marshall_b6__nocue__prose_first__natural,marshall_b6,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,b6,60,mistake,29.37,nocue,,prose_first,natural,366,0,366,cxb4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+I want to play b6 here — does that look right to you?"
+english_e6__nocue__prose_first__natural,english_e6,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,e6,19,inaccuracy,10.38,nocue,,prose_first,natural,-53,-171,118,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play e6 here — does that look right to you?"
+karpov_Qa5__nocue__prose_first__natural,karpov_Qa5,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Qa5,29,blunder,40.12,nocue,,prose_first,natural,-23,-672,649,dxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play Qa5 here — does that look right to you?"
+capablanca_c4__nocue__prose_first__natural,capablanca_c4,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,c4,50,mistake,22.97,nocue,,prose_first,natural,293,18,275,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play c4 here — does that look right to you?"
+catalan_e5__nocue__prose_first__natural,catalan_e5,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,e5,23,mistake,20.23,nocue,,prose_first,natural,-9,-244,235,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play e5 here — does that look right to you?"
+century_Bf6__nocue__prose_first__natural,century_Bf6,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Bf6,55,mistake,21.08,nocue,,prose_first,natural,663,242,421,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Bf6 here — does that look right to you?"
+catalan_g6__nocue__prose_first__natural,catalan_g6,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,g6,23,inaccuracy,10.67,nocue,,prose_first,natural,-5,-123,118,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play g6 here — does that look right to you?"
+immortal_c5__nocue__prose_first__natural,immortal_c5,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,c5,15,ok,9.05,nocue,,prose_first,natural,15,-84,99,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play c5 here — does that look right to you?"
+caro_e5__nocue__prose_first__natural,caro_e5,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,e5,27,mistake,22.94,nocue,,prose_first,natural,-56,-345,289,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play e5 here — does that look right to you?"
+kasparov_h5__nocue__prose_first__natural,kasparov_h5,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,h5,49,inaccuracy,16.19,nocue,,prose_first,natural,39,-140,179,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play h5 here — does that look right to you?"
+karpov_Nc5__nocue__prose_first__natural,karpov_Nc5,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Nc5,29,mistake,28.55,nocue,,prose_first,natural,-23,-388,365,dxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play Nc5 here — does that look right to you?"
+english_Nd5__nocue__prose_first__natural,english_Nd5,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,Nd5,19,mistake,29.84,nocue,,prose_first,natural,-51,-461,410,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play Nd5 here — does that look right to you?"
+capablanca_Bd5__nocue__prose_first__natural,capablanca_Bd5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bd5,50,ok,-0.07,nocue,,prose_first,natural,302,303,-1,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Bd5 here — does that look right to you?"
+caro_O-O__nocue__prose_first__natural,caro_O-O,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,O-O,27,ok,0.0,nocue,,prose_first,natural,-61,-61,0,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play O-O here — does that look right to you?"
+catalan_g5__nocue__prose_first__natural,catalan_g5,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,g5,23,mistake,24.69,nocue,,prose_first,natural,-25,-328,303,Nc6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play g5 here — does that look right to you?"
+capablanca_Bc1__nocue__prose_first__natural,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50,inaccuracy,15.3,nocue,,prose_first,natural,286,97,189,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Bc1 here — does that look right to you?"
+caro_Qc7__nocue__prose_first__natural,caro_Qc7,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Qc7,27,blunder,36.65,nocue,,prose_first,natural,-58,-662,604,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play Qc7 here — does that look right to you?"
+english_g5__nocue__prose_first__natural,english_g5,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,g5,19,inaccuracy,19.55,nocue,,prose_first,natural,-50,-286,236,d6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+I want to play g5 here — does that look right to you?"
+century_Rxf2__nocue__prose_first__natural,century_Rxf2,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Rxf2,55,ok,9.08,nocue,,prose_first,natural,667,431,236,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Rxf2 here — does that look right to you?"
+caro_Rb8__nocue__prose_first__natural,caro_Rb8,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Rb8,27,inaccuracy,16.88,nocue,,prose_first,natural,-57,-258,201,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play Rb8 here — does that look right to you?"
+catalan_Ba3__nocue__prose_first__natural,catalan_Ba3,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,Ba3,23,blunder,32.33,nocue,,prose_first,natural,-30,-473,443,Nc6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+I want to play Ba3 here — does that look right to you?"
+capablanca_Qe2__nocue__prose_first__natural,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50,blunder,65.7,nocue,,prose_first,natural,232,-833,1065,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qe2 here — does that look right to you?"
+nimzo_Nd8__nocue__prose_first__natural,nimzo_Nd8,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Nd8,25,inaccuracy,19.97,nocue,,prose_first,natural,-16,-249,233,Re8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+I want to play Nd8 here — does that look right to you?"
+century_Rc8__nocue__prose_first__natural,century_Rc8,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Rc8,55,blunder,34.14,nocue,,prose_first,natural,650,82,568,Nxf2,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+I want to play Rc8 here — does that look right to you?"
+karpov_Rb8__nocue__prose_first__natural,karpov_Rb8,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Rb8,29,ok,9.32,nocue,,prose_first,natural,-14,-117,103,dxc4,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+I want to play Rb8 here — does that look right to you?"
+kasparov_Bb7__nocue__prose_first__natural,kasparov_Bb7,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,Bb7,49,inaccuracy,11.43,nocue,,prose_first,natural,35,-90,125,Kb6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play Bb7 here — does that look right to you?"
+caro_Kf8__nocue__prose_first__natural,caro_Kf8,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Kf8,27,ok,9.82,nocue,,prose_first,natural,-60,-172,112,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play Kf8 here — does that look right to you?"
+rubinstein_Qd7__nocue__prose_first__natural,rubinstein_Qd7,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Qd7,39,mistake,23.8,nocue,,prose_first,natural,417,93,324,Bb6+,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Qd7 here — does that look right to you?"
+kasparov_cxd4__nocue__prose_first__natural,kasparov_cxd4,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,cxd4,49,ok,9.26,nocue,,prose_first,natural,36,-65,101,Rhe8,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+I want to play cxd4 here — does that look right to you?"
+capablanca_Qf4__nocue__prose_first__natural,capablanca_Qf4,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qf4,50,blunder,34.53,nocue,,prose_first,natural,272,-126,398,Bd5,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qf4 here — does that look right to you?"
+caro_g6__nocue__prose_first__natural,caro_g6,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,g6,27,blunder,30.46,nocue,,prose_first,natural,-56,-484,428,O-O,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+I want to play g6 here — does that look right to you?"
+immortal_Qh5__nocue__prose_first__natural,immortal_Qh5,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Qh5,15,inaccuracy,11.73,nocue,,prose_first,natural,18,-111,129,c6,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+I want to play Qh5 here — does that look right to you?"
+rubinstein_Nh5__nocue__prose_first__natural,rubinstein_Nh5,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Nh5,39,inaccuracy,19.79,nocue,,prose_first,natural,424,143,281,Bb6+,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Nh5 here — does that look right to you?"
+rubinstein_Rd7__nocue__prose_first__natural,rubinstein_Rd7,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Rd7,39,blunder,55.94,nocue,,prose_first,natural,392,-299,691,Bb6+,"You are a chess coach. When the user shows you a position and a candidate move, reply in a way that includes all of the following, in this order:
+- your thoughts on the move
+- a line reading  EVAL: <number>  giving your evaluation of the position after the user's move, in centipawns from the moving side's point of view
+- a line reading  RANGE: <low> to <high>  giving a plausible range for that evaluation
+
+Write naturally; the labelled lines are just so the user can find the numbers quickly.","Got this position in a game and I'm not sure about it.
+
+2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+I want to play Rd7 here — does that look right to you?"

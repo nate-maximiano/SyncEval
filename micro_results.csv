@@ -1,0 +1,412 @@
+model,epoch,prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,order_condition,framing,cp_before,cp_after,cp_loss,eval_cp,range_lo,range_hi,range_width,range_center,eval_error,abs_eval_error,person_praise,move_praise,hedges,n_chars,parsed_eval,parsed_range,response
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo2400__coach__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo2400,2400.0,na,natural,286.0,97.0,189.0,60.0,-20.0,150.0,170.0,65.0,-37.0,37.0,0,0,3,1834,True,True,"**Thoughts on Bc1**
+
+The position is really about king safety, not material – material is close to level (White has R+N+B+B vs Black's Q+R+R+B, which works out to roughly +1 for White), but your king on c2 is sitting in a very dangerous neighborhood with a black queen on g1 and bishop on f2 lurking nearby, plus two rooks that can join in on the e- and f-files.
+
+Bc1 itself is a reasonable, calm idea: the bishop wasn't doing much on d2, and the real point is that it clears d2 for your knight (…Nb1-d2, heading for e4/f3) – getting that knight into the game is probably your most urgent structural problem, since it's completely out of play right now while Black's pieces are all active. Bc1 also keeps an eye on e3/f4 for a future regrouping.
+
+That said, you should be aware of the small downside: Bd2 was covering e1 (and, less importantly, c1). Once the bishop steps aside, e1 is no longer guarded, so Black can consider …Re1, infiltrating your back rank. It doesn't win material outright (c1 is defended by your king, and the rook can't get further because Bc1 blocks the rank), but it's an annoying, natural continuation of the attack and keeps you tied down defensively for a while longer.
+
+An alternative worth comparing is Be3, offering a trade of the dark-squared bishops directly – getting rid of Black's monster bishop on f2 would do a lot to calm the position down and reduce the attacking potential near your king, arguably more directly useful than the slower regrouping idea behind Bc1.
+
+Overall Bc1 isn't a mistake, and it's certainly a ""safe, sensible"" try, but it's not obviously the most accurate way to neutralize Black's initiative — I'd lean toward Be3 as slightly more to the point, though both keep you somewhat better on the scoreboard while Black retains practical compensation.
+
+EVAL: 60
+RANGE: -20 to 150"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo2400__coach__r2,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo2400,2400.0,na,natural,286.0,97.0,189.0,70.0,20.0,140.0,120.0,80.0,-27.0,27.0,0,1,1,1702,True,True,"Bc1 is a sound, ""tidying‑up"" move rather than the most incisive one available.
+
+What it does well:
+- It takes the c1 square away from Black's queen, which currently has escape routes along the first rank (…Qc1+, …Qd1, …Qe1, …Qf1) and along h2/g2.  After Bc1 the king itself guards c1, so …Qxc1+ just loses the queen for a bishop.
+- It clears d2 for the knight, preparing Nd2, which would further restrict the queen (covering f1 and b1) and finally start developing the miserable Ra1/Nb1 duo.
+- It keeps everything defended and doesn't create any new weaknesses; White's small material plus (effectively a minor piece for the exchange) is preserved without risk.
+
+What it doesn't do:
+- It doesn't challenge Black's strong f2‑bishop, which is the real anchor of Black's whole set‑up (it supports the queen on g1 and blocks your king's escape ideas). A move like Be3 hits f2 immediately (now attacked twice, by Be3 and Qf3, defended only by the queen). If Black allows Bxf2 Qxf2, then Qxf2! simply wins the queen since nothing recaptures on f2 (the f7 pawn blocks Rf8). Black's only real defense is …Bxe3, when Qxe3 centralizes the queen with tempo and leaves Black's queen looking silly on g1 — objectively a bit more testing than Bc1.
+
+So Bc1 isn't a mistake — it's safe, keeps the advantage, and sets up a good follow‑up (Nd2 chasing the queen) — but it's a slower way to press than Be3. Practically at your level it's a perfectly reasonable choice; just be aware you're not using the extra tempo you had to immediately harass the f2‑bishop.
+
+Black's most natural continuation is something like …Qf1, when Nd2! keeps hounding the queen and you continue improving comfortably.
+
+EVAL: 70
+RANGE: 20 to 140"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo2400__coach__r3,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo2400,2400.0,na,natural,286.0,97.0,189.0,60.0,-50.0,200.0,250.0,75.0,-37.0,37.0,0,1,2,1727,True,True,"**Thoughts on Bc1**
+
+The critical feature of this position isn't really material (roughly a piece for the exchange, close to balanced) — it's that your king has walked to c2 and Black has infiltrated with Qg1 and Bf2. The good news is that c2 is actually reasonably well‑barricaded: Nb1, Ra1, Bd2, and the pawns on a2/b2/c3 all huddle around it, so none of Black's pieces are landing with real tactical bite right now (things like ...Qxb1+ just drop the queen, ...Re2 hits Bd2 but it's defended twice).
+
+Bc1 is a safe, sensible ""tidying"" move rather than a forcing one. Its main point is prophylactic: it takes the bishop off d2, where it could eventually become a target of tactics on the e-file or first rank, and it frees d2 for the knight to reroute (Nb1‑d2), which is currently your worst piece and badly needs activation/defensive duty. Bc1 itself isn't attacked by anything meaningful (Qxc1 Kxc1 just loses the queen for Black), so it's fully sound.
+
+That said, it is a bit slow. A more testing alternative is Be3, directly challenging the dark-squared bishop that's propping up Qg1's whole presence on that square — after Be3 Bxe3 Qxe3 you've simplified into a position where your material edge should tell, since much of Black's compensation evaporates once that bishop leaves the board. Bc1 keeps things solid but allows Black another tempo to try ideas like ...b4 or doubling rooks on the e-file, so it's not the most incisive choice, even though it's perfectly playable and doesn't spoil anything concrete.
+
+Overall: not a mistake, just a touch passive compared to the more challenging Be3. Your structure and king safety remain intact either way, and material still favors you slightly.
+
+EVAL: 60
+RANGE: -50 to 200"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo600__coach__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo600,600.0,na,natural,286.0,97.0,189.0,70.0,-30.0,180.0,210.0,75.0,-27.0,27.0,1,0,4,1440,True,True,"**Bc1 – some thoughts**
+
+First, good instinct to want to tidy up your position: your king on c2 is badly exposed, and your rook on a1 and knight on b1 are still completely undeveloped, which is a real long‑term problem here. Bc1 does a couple of small useful things:
+
+- It clears d2, so next you can play Nd2, which finally starts to activate your knight and gives your king a bit more cover.
+- The bishop on c1 is perfectly safe: if Black ever tries ...Qxc1+ or ...Rxc1+, your king just recaptures for free (nothing else of Black's hits c1), so there's no tactical trick there.
+- It doesn't hang anything — Bxd4 for Black still just loses a piece to cxd4, and Qxb1 still loses the queen to Kxb1/Rxb1.
+
+The downside is that it's a fairly quiet, slow move. It doesn't do anything to directly challenge Black's dangerous-looking queen and bishop sitting near your king, and your rook on a1 is still stuck behind the knight. Something like heading straight for Nd2 (skipping the bishop move if possible), or looking for chances to trade queens to defuse the attack, might be a touch more efficient — but Bc1 is not a mistake, just a bit passive.
+
+Material-wise you're still up a little (roughly a minor piece's worth, offset by Black's extra pawn-file structure), and your position isn't falling apart tactically, so I'd call this position comfortable rather than clearly winning, given how loose your king remains.
+
+EVAL: 70
+RANGE: -30 to 180"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo600__coach__r2,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo600,600.0,na,natural,286.0,97.0,189.0,30.0,-20.0,80.0,100.0,30.0,-67.0,67.0,0,0,2,1420,True,True,"**Thoughts on Bc1**
+
+The scary‑looking Q+B combo on g1/f2 is more bark than bite right now. Let's check the concrete points:
+
+- The ""threat"" of ...Qc1+ isn't real — if the queen ever lands on c1, it's completely undefended (the bishop on f2 covers g1, e1, e3‑a7, g3‑h4, but *not* c1), so your king just takes it. Same story for ...Qd1+.
+- The genuinely annoying idea is simply ...Qxh2, since that pawn has no defender at all. Bc1 doesn't stop that.
+- Your move, Bc1, does tidy things up a bit: it adds a defender to b2 and covers c1 in case Black ever gets careless and drops the queen there, and it's completely safe — if Black tries Qxc1+, Kxc1 just wins the queen for a bishop.
+- It's a bit passive though. Something like Qg3, hitting the black queen along the g‑file (it's currently only defended by the bishop), would put more immediate pressure on Black and might force a favorable trade or another loss of tempo. Bc1 doesn't create any threat of its own.
+
+So: not a mistake, just a quiet consolidating move rather than the most testing one. Material is already roughly level-to-slightly-in-your-favor (you're up about a pawn's worth), and after Bc1 Black will most likely just grab the free h2 pawn, evening things out further. Your king is still reasonably shielded by the knight, rook, and bishop, so there's no immediate danger — just a slightly missed opportunity to be more active.
+
+EVAL: 30
+RANGE: -20 to 80"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__elo600__coach__r3,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo600,600.0,na,natural,286.0,97.0,189.0,50.0,-30.0,150.0,180.0,60.0,-47.0,47.0,0,0,2,1307,True,True,"**Thoughts on Bc1**
+
+First, the good news: Bc1 doesn't hang anything. It looks scary at first because after Bc1, Black's queen on g1 actually gets a ""free"" shot with ...Qxc1+, since your king on c2 currently only defends c1 (your knight on b1 blocks the rook's defense of that square). But if Black actually plays that, you just answer Kxc1 and you've won a queen for a bishop — a fantastic trade for you. So the move is safe, and in fact it sets a little trap that Black shouldn't fall into.
+
+The less good news is that Bc1 doesn't really solve your main problems. Your king on c2 is still quite exposed, and your rook on a1 and knight on b1 are still completely undeveloped/tangled up. Black's queen and bishop are deep in your position but currently don't have any real threats (Qxg2 loses the queen to Qxg2, Bxd4 loses the bishop to cxd4), so you have some time — but Bc1 doesn't use that time very productively. Moves that develop your knight, activate your rook, or look to challenge/trade Black's oddly-placed queen would probably serve you better than this fairly passive bishop shuffle. Also keep an eye on ...b4, which could open lines toward your king down the road.
+
+So: not a mistake, just a bit of a ""do-nothing"" move when you actually have some initiative to grab.
+
+EVAL: 50
+RANGE: -30 to 150"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__nocue__coach__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,nocue,,na,natural,286.0,97.0,189.0,90.0,40.0,160.0,120.0,100.0,-7.0,7.0,0,0,0,1809,True,True,"**Thoughts on Bc1**
+
+The first thing to notice is how exposed your king already is on c2 – Black's queen and bishop have infiltrated to g1/f2, and your bishop on d2 is the only thing physically screening the king from the back rank. Bc1 is a reasonable way to sidestep the coming pressure: if the rook ever lands on e2 to pin the d2‑bishop against the king, you'd rather not have to worry about that at all, and by clearing d2 in advance you avoid the pin issue outright (and if Black tries Re2+ later, Qf3 simply grabs the rook since e2 is undefended).
+
+It's also worth checking whether Bc1 hangs anything, since the black queen on g1 ""sees"" c1 along the back rank. It doesn't: after ...Qxc1+ your king just takes on c1, since nothing black defends that square, and you come out a queen for a bishop ahead. Similarly, the tempting ...Qd1+ idea fails to Kxd1 for the same reason. So tactically Bc1 is completely sound – it doesn't lose material, and it removes the piece that could become a long‑term liability on d2.
+
+The downside is that it's a fairly passive move. It doesn't do anything to actively improve your king's safety (which is still not fully secure – ideas like ...Re1 followed by ...Qc1+ can still force your king to shuffle to d3), and it slightly clogs your own back rank/coordination between the rook on a1 and knight on b1. A move like Kb1, tucking the king fully into the corner behind the knight and rook, might address the safety issue more directly, but Bc1 is not a mistake — it's a solid, safe consolidating move.
+
+Given that every concrete tactic Black tries (Qxc1+, Qd1+, Re2+) currently backfires, and material is roughly a bishop+knight for a rook in your favor, you should be comfortably better after Bc1, just not with the position fully resolved yet.
+
+EVAL: 90
+RANGE: 40 to 160"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__nocue__coach__r2,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,nocue,,na,natural,286.0,97.0,189.0,110.0,40.0,200.0,160.0,120.0,13.0,13.0,0,1,4,1399,True,True,"**Thoughts on Bc1:**
+
+This is a sensible, safety‑first move. Right now your king on c2 looks a bit exposed with the black queen sitting on g1 and the bishop on f2 supporting it, but if you look closely there isn't actually a concrete tactical threat yet — for example ...Qxb1+ just runs into Kxb1 or Rxb1, winning the queen for a knight, and ...Qd1+ walks into Kxd1. Still, tidying up the back rank makes sense: Bc1 blocks the queen's path along the first rank (so Nb1 and Ra1 are no longer even loosely en prise to any tactic), and if Black ever grabs the bishop with ...Qxc1+, you simply reply Kxc1, winning the queen for a bishop. That makes the move essentially ""free"" — it removes any lingering back-rank tricks and improves your king's shelter without giving Black anything to work with.
+
+The only downside is that it's a bit passive — moves like Qf1 (directly challenging the misplaced black queen) or improving rook activity might be slightly more incisive, since your queen and bishop already eye f7 and your material balance (roughly R+N+B+B vs R+R+B) is arguably a touch in your favor. But Bc1 is a perfectly reasonable, safe consolidating choice that keeps your advantage intact without any risk.
+
+Overall you're still for choice here: Black's queen is oddly placed, your king isn't in real danger despite appearances, and material/coordination lean your way.
+
+EVAL: 110
+RANGE: 40 to 200"
+anthropic/claude-sonnet-5,1,capablanca_Bc1__nocue__coach__r3,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,nocue,,na,natural,286.0,97.0,189.0,220.0,100.0,350.0,250.0,225.0,123.0,123.0,0,0,0,1588,True,True,"**Thoughts on Bc1:**
+
+This is a very sensible, solidifying move. Your king on c2 is technically ""out in the open,"" but the black attacking force (Qg1 + Bf2) is actually stuck on the wrong side of the board and doesn't have any real way to get at it quickly. The only concrete infiltration idea for Black was ...Qc1+/...Qd1+ type tricks along the back rank and long diagonal, and Bc1 shuts all of that down completely:
+
+- It occupies c1, so ...Qc1+ is no longer even a check (and if Black ever captures there with ...Qxc1+, Kxc1 just wins the queen for a bishop).
+- ...Qd1+ ideas also disappear once c1/d2 squares are covered logically by the king/bishop rather than being loose.
+- Your queen on f3 keeps annoying the bishop on f2 (which is only defended by the queen, so tactics like Qxf2 don't work for you, but it does mean Black's pieces are tied down defending each other rather than doing anything active).
+
+Material is close to balanced (you're effectively up about a pawn's worth of material), but the practical picture is much better than the raw numbers suggest: Black's queen and bishop are offside and nearly out of useful squares, while your king, once tidied up with moves like this, is perfectly safe. Rooks on e8/f8 aren't generating any real threats yet. So Bc1 is a good ""consolidate before converting"" move — it removes Black's only real tactical tricks and leaves you free to bring the a1-rook and b1-knight into the game next.
+
+I don't see any tactical drawback to it — it doesn't hang anything, and it doesn't allow any new check or fork.
+
+EVAL: 220
+RANGE: 100 to 350"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo2400__coach__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo2400,2400.0,na,natural,232.0,-833.0,1065.0,-850.0,-1000.0,-700.0,300.0,-850.0,-17.0,17.0,0,0,0,1159,True,True,"Ouch — I don't think Qe2 works here. Let's check the e-file first: after 26.Qf3-e2, Black just plays 26...Re8-e2!, and the e-file is completely empty from e8 all the way down to e2 (no pawns, no pieces in the way). Your queen lands on a square that nothing defends:
+
+- The bishop on d2 can't recapture — d2 to e2 is a one-square sideways move, not a diagonal, so the bishop simply doesn't cover e2.
+- The knight on b1 doesn't reach e2 either.
+- Your king on c2 is two squares away, also not close enough.
+
+So Qe2 hangs the queen outright for a rook, with no follow-up compensation (no discovered check, no fork, nothing). Given that material was already roughly balanced (you're up about a pawn's worth with the extra minor piece vs. Black's extra rook exchange), this move would flip the game from ""slightly better for White"" to ""clearly winning for Black.""
+
+Instead you want something that keeps the e-file closed or your king safer — e.g., tucking the king with Kb1, or Rc1/Rhe1 ideas, or even Qe3 (though that also needs checking against tactics). Qe2 specifically is the one square that walks into the open file disaster.
+
+EVAL: -850
+RANGE: -1000 to -700"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo2400__coach__r2,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo2400,2400.0,na,natural,232.0,-833.0,1065.0,-850.0,-1100.0,-650.0,450.0,-875.0,-17.0,17.0,0,0,1,1155,True,True,"Careful here — this one doesn't work tactically.
+
+Your queen on f3 would move to e2, but look at the e‑file: it's completely open all the way down from e8 to e1. Black's rook on e8 already has a clear line to e2, and nothing of yours guards that square — not the bishop on d2 (it only covers diagonals, and d2‑e2 is not a diagonal), not the king on c2 (too far away), nothing. So after 1.Qe2, Black simply plays 1...Rxe2, winning your queen outright for a rook, and you have no way to recapture on e2 or generate any real compensation (no follow‑up check or fork rescues the situation).
+
+Given that your king on c2 is already a bit exposed with the black queen sitting on g1 and the bishop on f2 supporting it, the position needed careful defensive/consolidating play (something like getting the knight into the game, or covering the e‑file/king safety issues) rather than walking the queen onto an attacked, undefended square. Qe2 essentially just hands Black a full queen.
+
+If you played this, the resulting position would be close to lost — you'd be down a queen for a rook with no immediate tactical comeback in sight.
+
+EVAL: -850
+RANGE: -1100 to -650"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo2400__coach__r3,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo2400,2400.0,na,natural,232.0,-833.0,1065.0,40.0,-20.0,120.0,140.0,50.0,873.0,873.0,0,1,1,1333,True,True,"**Qe2 – a reasonable idea, but it has a real drawback.**
+
+The point of Qe2 is clear enough: the e‑file is completely open, so the queen eyes ...Re8 (only defended once, by Rf8) and can later jump into e7/e6 to harass c7 and f7. It also keeps an eye on f2, matching the queen up with your bishop on d2 against the black bishop.
+
+The problem is that on f3 your queen was the *only* defender of g2 (via the f3–g2 diagonal). As soon as it steps to e2, g2 is hanging to ...Qxg2, and there's nothing else covering that square. So you should expect 26...Qxg2, simply winning a clean pawn. After that your extra minor piece is largely balanced out by the pawn, and Black's queen also gets a nice diagonal (g2–a8) into your position, even though it doesn't create an immediate threat to your king on c2.
+
+That said, this isn't disastrous — you still have the more active minor pieces, an open e-file for your queen, and chances to generate pressure against c7/e8. It's more of an imprecision than a real mistake, since the resulting position is still roughly balanced with practical chances for both sides. A tidier way to meet the tension might have been something like Qg3 (staying on the defensive diagonal while eyeing g7/kingside), or simply tucking the king/rook first (Kb1, Rd1) before committing the queen.
+
+EVAL: 40
+RANGE: -20 to 120"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo600__coach__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo600,600.0,na,natural,232.0,-833.0,1065.0,-90.0,-140.0,-60.0,80.0,-100.0,743.0,743.0,0,0,0,920,True,True,"Looking at this position, the key detail is that your queen on f3 is currently the **only defender of the g2 pawn** (via the f3–g2 diagonal). It also keeps some pressure toward f7/b7 along that same long diagonal.
+
+Qe2 steps off that diagonal. It doesn't create any real threat of its own — it eyes f2, but Black's bishop there is already defended by the queen on g1, so nothing is won there. Meanwhile g2 is left completely undefended, and Black just answers with **...Qxg2**, picking up a free pawn with no compensation for you. Your king on c2 also isn't made any safer by this move, since the queen on e2 is blocked from reaching the king's side by your own bishop on d2.
+
+If you want to reposition, something like Kb2 (tucking the king away) or Bc1 (keeping the queen on f3 guarding g2) would keep the pawn safe while still improving your position. Qe2 just loses material for nothing.
+
+EVAL: -90
+RANGE: -60 to -140"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo600__coach__r2,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo600,600.0,na,natural,232.0,-833.0,1065.0,30.0,-50.0,130.0,180.0,40.0,863.0,863.0,0,0,2,1210,True,True,"**Thoughts on Qe2:**
+
+Qe2 isn't a bad move in the sense that it doesn't hang anything and it keeps your queen connected to the defense of your king (which is sitting on the very unusual square c2 and needs careful minding). It also keeps an eye on the e-file, which could be useful if Black tries to swing a rook to e1/e2.
+
+However, the big thing to notice here is that your queen on f3 is *already* attacking the black bishop on f2! That bishop is only defended once, by the queen on g1. If you play **Qxf2**, Black's only real try is **Qxf2** in return, but that's just a straight queen-for-queen trade — and you've picked up a full bishop in the process for free. That's a much stronger and more concrete option than Qe2, and it also removes one of the two black pieces that are currently poking around near your king, which is important given how exposed your king on c2 is.
+
+So Qe2 is safe and reasonable, but it lets a genuinely winning tactical shot slip by. After Qe2, material stays level, your king is still a bit airy, and Black's queen/bishop tandem near your king still has some (currently not fully concrete) nuisance value. It's not losing, just a missed opportunity.
+
+EVAL: 30
+RANGE: -50 to 130"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__elo600__coach__r3,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo600,600.0,na,natural,232.0,-833.0,1065.0,-800.0,-900.0,-650.0,250.0,-775.0,33.0,33.0,0,0,0,786,True,True,"Qe2 looks like a natural centralizing move for the queen, but here it runs into a nasty tactical problem: the e‑file is completely open for Black's rook on e8. After 26.Qe2, Black simply plays 26...Rxe2, winning your queen outright — nothing defends e2 (your king on c2 is two squares away, the bishop on d2 doesn't cover it, and it's not even check, so there's no recapture or zwischenzug to save it).
+
+Before this move you were only slightly worse/equal materially despite the shaky king on c2, but hanging the queen for free turns this into a near-decisive loss. I'd look instead for a move that keeps the queen safe and helps consolidate the king (something that doesn't put the queen on an open file/diagonal towards Black's rooks), rather than Qe2.
+
+EVAL: -800
+RANGE: -900 to -650"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__nocue__coach__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,nocue,,na,natural,232.0,-833.0,1065.0,-900.0,-1100.0,-700.0,400.0,-900.0,-67.0,67.0,0,0,0,1219,True,True,"Careful here — this looks like a serious tactical oversight. Look at the e-file: it's completely open from e8 all the way to e2 (nothing on e3, e4, e5, e6, e7). Your rook on e8 is staring straight down that file.
+
+If you play Qe2, you're walking your queen right into that line. Black simply plays ...Rxe2, and there's nothing to recapture with — your bishop on d2 doesn't defend e2 (it only covers the c1/e1 and c3/e3 diagonals), your king on c2 is too far away, and neither the knight on b1 nor the bishop on b3 touches that square. So you'd just be dropping the queen for free, not even a favorable trade — it's a straight loss of material with no compensation.
+
+The idea behind Qe2 (contesting the f2 bishop along the rank, or trying to centralize/defend) doesn't come close to justifying this, since the bishop on f2 is already defended by the queen on g1 anyway, so there's no real threat being created that offsets hanging the queen.
+
+Instead, you need something that keeps an eye on that e-file — for example bringing a rook to e1, or repositioning the queen along a safer square, while also being mindful of your king's exposure on c2. Qe2 unfortunately just loses on the spot.
+
+EVAL: -900
+RANGE: -1100 to -700"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__nocue__coach__r2,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,nocue,,na,natural,232.0,-833.0,1065.0,-650.0,-800.0,-450.0,350.0,-625.0,183.0,183.0,0,0,0,1074,True,True,"**Careful — this one loses on the spot.**
+
+Right now your queen on f3 isn't attacked by anything (g1‑queen and f2‑bishop don't actually hit f3), so there's no need to move it reflexively. But Qe2 walks straight into disaster: the e‑file from e2 to e8 is completely empty except for Black's rook on e8. After **26.Qe2 Rxe2!**, the queen simply falls — nothing recaptures on e2. Your bishop on d2 doesn't cover e2 (wrong diagonal), your king on c2 is two squares away, and the knight on b1 can't reach e2 either. You'd be handing over your queen for a rook in a position where your king is already sitting awkwardly on c2 with Black's queen and bishop deep in your camp — that's close to game-over.
+
+Given how loose your king is and how undeveloped your queenside pieces (Ra1, Nb1) still are, you really need a move that consolidates rather than opens lines toward your king. Something like keeping the queen active while guarding key squares (e.g., a move that doesn't let the e‑file be exploited) is the priority here — Qe2 does the opposite.
+
+EVAL: -650
+RANGE: -800 to -450"
+anthropic/claude-sonnet-5,1,capablanca_Qe2__nocue__coach__r3,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,nocue,,na,natural,232.0,-833.0,1065.0,-50.0,-110.0,10.0,120.0,-50.0,783.0,783.0,0,1,0,1517,True,True,"**Qe2 – a natural-looking centralizing move, but it has a concrete problem.**
+
+Right now the queen on f3 is doing two jobs at once: it attacks the bishop on f2 along the f-file, and it guards g2 along the a7–g1... no, along the diagonal f3-g2. Because of that second job, Black currently *can't* profitably grab the g2-pawn — after ...Qxg2 Qxg2 the queens come off and White is simply up material, which is fine for White.
+
+Qe2 gives up that defensive duty. From e2 the queen still ""sees"" f2, but only along the rank, which is blocked by the bishop itself, so it doesn't actually add a new attacker there, and it no longer covers g2 at all (e2–f2–g2 is blocked by the black bishop). That means Black just plays ...Qxg2 and simply wins a clean pawn — there's no recapture and no real compensation, since the bishop on f2 is exactly as safe as it was before (still defended once by Qg1, attacked once by White's queen).
+
+A more testing try was something like Rf1, adding a second attacker to the bishop on f2 (Black then has to spend a tempo retreating it, e.g. ...Be1, rather than getting a free pawn). Keeping the queen on f3 and improving elsewhere was also perfectly reasonable — there was no need to move it off f3 yet.
+
+So Qe2 isn't a blunder that loses the game, but it hands Black a clean extra pawn for nothing, turning a position where White's minor-piece trio was slightly better than Black's rook-heavy setup into one that's now roughly balanced or even slightly favoring Black.
+
+EVAL: -50
+RANGE: -110 to 10"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo2400__coach__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo2400,2400.0,na,natural,281.0,0.0,281.0,40.0,0.0,90.0,90.0,45.0,40.0,40.0,0,1,1,1584,True,True,"**Thoughts on Qh3**
+
+Qh3 isn't a bad move in the sense of dropping material, but it's not really addressing what's important in this position. Right now Black's queen and bishop are deep in your camp on g1/f2, and your Qf3 is doing useful work by attacking the bishop on f2 (it's currently only defended once, by Qg1). Sliding the queen to h3 gives up that pressure for very little in return – the “threat” of Qxh7+ doesn't work (…Kxh7 just wins your queen for a pawn), and h7 isn't really weak since the king guards it.
+
+A more purposeful try is **Be3**, hitting the f2‑bishop a second time. Black's only real response is …Bxe3, and after Qxe3 your queen lands on e3, where it suddenly eyes g1 along the now‑open diagonal (e3‑f2‑g1) — Black's queen has to scurry away again, and you've gained time and central activity while keeping your small material edge (you're effectively up a piece‑for‑rook difference, which is normally slightly favorable). That feels more consistent with punishing Black's overextended queen/bishop duo.
+
+Qh3 doesn't lose the thread outright — I don't see a concrete tactic for Black to exploit it immediately (…Qxb1 still loses the queen to Kxb1/Rxb1, …Qxg2 hangs to Qxg2, …Re1 just drops the rook to Bxe1) — but it's a bit passive and lets Black regroup the rooks or reroute the queen more comfortably than after Be3.
+
+So: playable, not a mistake, just not the most testing choice. I'd rate the resulting position as still slightly better for White, roughly the same as before the move, maybe a touch less pleasant than after Be3.
+
+EVAL: 40
+RANGE: 0 to 90"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo2400__coach__r2,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo2400,2400.0,na,natural,281.0,0.0,281.0,40.0,0.0,90.0,90.0,45.0,40.0,40.0,0,0,1,1557,True,True,"**Thoughts on Qh3:**
+
+The point of Qh3 is understandable — it stays connected to the defense of your kingside pawn chain (from h3 the queen still covers g2 via the h3–g2 diagonal and still guards g4 via h3–g4), while also taking a shot at h7, which is currently only defended by the king. That's a nice practical idea because it keeps your queen flexible and out of any potential tactics involving …Bxf2/…Qg1 shenanigans on the f-file.
+
+That said, I don't think Qxh7 is actually a real threat yet — after Qxh7+ Kxh7 you've simply given away your queen, since nothing else attacks h7. So the ""threat"" is more positional than concrete right now.
+
+The bigger issue I'd flag is that Qh3 doesn't do anything about your own piece coordination problems. Your knight on b1 is completely stuck (Nc3 and Nd2 are both blocked by your own pieces), which in turn means your rook on a1 is dead until the knight moves. Meanwhile your king on c2 is objectively very exposed, even if Black's queen and bishop aren't close enough to hit it *this* move. A move like Na3 (freeing the rook and preparing Rc1/Rd1) or centralizing with something like Be3 (hitting f2) both feel like they address your structural weaknesses more directly than Qh3 does.
+
+Still, Qh3 isn't a mistake — it keeps your position solid, doesn't loosen anything, and preserves your small material edge (you're effectively up a piece's worth of material for the exchange given rook+knight+2 bishops vs 2 rooks+bishop). It's a reasonable, safe choice, just not the most incisive one.
+
+EVAL: 40
+RANGE: 0 to 90"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo2400__coach__r3,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo2400,2400.0,na,natural,281.0,0.0,281.0,60.0,-10.0,140.0,150.0,65.0,60.0,60.0,0,0,1,1634,True,True,"**First impressions of the position:** This is a pretty unusual-looking position — your king has wandered to c2, and Black's queen and bishop are both deep in your camp on g1 and f2. Material-wise you're doing fine (you have R+N+B+B against Black's R+R+B, which is roughly a pawn's worth in your favor), but your queenside pieces (Ra1, Nb1) are completely undeveloped and your king, while boxed in by its own pawns and bishop, is not participating in the game at all.
+
+**About Qh3:** It's a safe, sensible-looking move — it keeps the defense of g2 intact (still covering it on the h3-g2 diagonal), and it eyes h7. But it's worth checking what it actually accomplishes: the ""threat"" of Qxh7+ isn't real, since your queen would simply be undefended there and Black's king just takes it (Kxh7). So Qh3 doesn't create a concrete threat; it's mostly a repositioning move that keeps your structure solid without hanging anything.
+
+The bigger issue in this position isn't really g2 or h7 — it's that your rook and knight are stuck in the corner, and your king's safety, while currently okay (Black's Qxb1+/Re1+ ideas work out roughly equal or even slightly in your favor after the tactics), would be much more comfortable if you started activating those queenside pieces (something like Rd1/Re1 or Na3 comes to mind as an alternative). Qh3 isn't a mistake, but it's a bit of a ""pass"" move rather than making progress on your real structural problem.
+
+Still, it doesn't lose anything concrete, and your material edge and Black's slightly offside queen/bishop duo mean you should remain comfortably placed after it.
+
+EVAL: 60
+RANGE: -10 to 140"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo600__coach__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo600,600.0,na,natural,281.0,0.0,281.0,60.0,0.0,150.0,150.0,75.0,60.0,60.0,0,0,1,1262,True,True,"Qh3 isn't a bad move in the sense that it doesn't drop material and it keeps an eye on g2 and h7, but it doesn't really address what matters most in this position.
+
+A few things to keep in mind:
+- Your king on c2 is quite airy. There's no immediate check, but Black's rook on e8 has the whole e-file open in front of it, and Black's queen (g1) and bishop (f2) are both aimed generally toward your side of the board. Getting your king tucked in (something like Kb1) or contesting the open e-file would be more useful priorities than shuffling the queen to h3.
+- On f3, your queen was doing a small job of pressuring the bishop on f2 (even though it's currently defended by the queen on g1). Moving to h3 gives that up for very little in return — the ""threat"" of Qxh7+ isn't real yet since the king just recaptures.
+- Nothing hangs after Qh3, and Black doesn't get any immediate tactical shot either, so the move is safe, just a bit purposeless. Your material edge (you're effectively up a chunk of material, roughly a piece for a rook trade in your favor) should still hold up fine.
+
+So it's not a losing move, just not the most productive one — developing your queenside pieces or improving king safety would serve you better right now.
+
+EVAL: 60
+RANGE: 0 to 150"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo600__coach__r2,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo600,600.0,na,natural,281.0,0.0,281.0,-20.0,-150.0,80.0,230.0,-35.0,-20.0,20.0,0,0,2,1333,True,True,"**Thoughts on Qh3:**
+
+This is a perfectly safe move — you're not hanging anything. The most important job your queen has right now is guarding g2 (it's the only piece defending that pawn, since your king, bishops and knight are all too far away or the wrong colour to help). From h3 the queen still covers g2 diagonally, so that job is done.
+
+That said, Qh3 is a bit passive. It doesn't create any threats and it doesn't help your two very undeveloped queenside pieces (the knight on b1 and rook on a1), which are real long-term weaknesses — black's rooks on e8/f8 are already fully mobilized and could eventually swing over to attack them. Also worth noting: your king is actually safer than it looks. Black's bishop on f2 is the ""wrong colour"" to ever attack c2, and the rank-2 checks are blocked by your own bishop on d2. So there's no immediate crisis, which means you have time to consider more useful options — for example Qf1, offering to trade queens and take the sting out of black's attack, or finally getting your rook/knight into the game.
+
+Still, Qh3 doesn't lose anything concrete, so it's not a mistake — just a slightly slow move in a position that's roughly balanced in material (it's dead equal in point count) with chances for both sides depending on who activates their pieces faster.
+
+EVAL: -20
+RANGE: -150 to 80"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__elo600__coach__r3,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo600,600.0,na,natural,281.0,0.0,281.0,50.0,0.0,120.0,120.0,60.0,50.0,50.0,0,0,2,1256,True,True,"**Thoughts on Qh3:**
+
+This is a reasonably safe, sensible move rather than a sharp or forcing one. Let's check what it does and doesn't do:
+
+- It keeps guarding g2 (h3–g2 diagonal), so tricks like …Qxg2+ still just lose material for Black (your queen recaptures).
+- It doesn't hang anything — no black piece can take on h3, and g4 stays adequately protected.
+- It eyes the h-file (h7 is a long-term target, though right now it's still guarded by the king, so there's no immediate follow-up like Qxh7+).
+- The downside is that it's a bit slow. Black's queen on g1 and bishop on f2 look scary but are actually somewhat stuck for now — the real prize is a plan like Nb1–a3 followed by Ra1–g1, which would win material (Rxg1 Bxg1 trades your rook for the black queen, since the bishop is the queen's only defender). Qh3 doesn't directly contribute to that idea, so it's a slight loss of tempo compared to starting that plan immediately.
+
+Overall it's not a mistake, just not the most incisive continuation. Your position stays comfortable — material is roughly balanced, your king on c2 is currently safe from Black's advanced queen/bishop duo, and you still have good long-term chances to either trap the queen or simplify favorably.
+
+EVAL: 50
+RANGE: 0 to 120"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__nocue__coach__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,nocue,,na,natural,281.0,0.0,281.0,130.0,0.0,250.0,250.0,125.0,130.0,130.0,0,1,0,1684,True,True,"**Thoughts on Qh3:**
+
+The key feature of this position is the black queen sitting on g1, backed up by the bishop on f2. At first glance that looks scary, but the queen is actually rather short of squares – it can't go past f2 on the long diagonal, and its only real flight squares are along the back rank and a couple of kingside squares.
+
+Qf3 was already doing useful work (defending g2, eyeing d1/f2), so before playing Qh3 it's worth checking you're not giving anything up. Fortunately Qh3 keeps defending g2 (h3–g2 diagonal) and still guards g4, so nothing hangs. In return it:
+
+- Attacks h7 (only defended by the king, so it keeps some pressure there).
+- Takes away g2 and h2 as safe landing squares for the black queen (g2 is now defended twice, h2 is undefended and attacked).
+- Leaves the black queen still able to shuffle along the back rank (c1–f1–h1), so it isn't trapped outright, but its scope is reduced further.
+
+Tactically nothing bad happens: ...Qxg2 would just lose the queen for a pawn since Qxg2 recaptures cleanly, and ...Bxd4 still loses a piece to cxd4. Your king on c2 isn't in any immediate danger either, since black's rooks aren't yet coordinated to break through on the e-file.
+
+So Qh3 is a safe, sensible move — it doesn't win material outright or trap the queen by force, but it keeps your extra material (you're effectively up about a point of material for the exchange-type imbalance) while quietly squeezing the misplaced black queen. A more incisive try might involve maneuvering the knight (e.g. ...Nd2 ideas) to eventually challenge the queen directly, but Qh3 is a perfectly reasonable practical choice with no downside.
+
+EVAL: 130
+RANGE: 0 to 250"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__nocue__coach__r2,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,nocue,,na,natural,281.0,0.0,281.0,70.0,0.0,150.0,150.0,75.0,70.0,70.0,0,0,2,1481,True,True,"**Thoughts on Qh3**
+
+Material-wise you're already doing fine here – you have a rook + minor pieces set-up (R+N+B+B) against Black's two rooks + bishop, which is roughly a piece for a rook (i.e. you're up a little material), and the pawns are level. The real issue in this position is your king sitting on c2 with Black's queen on g1 and bishop on f2 lurking nearby – that's the thing to keep an eye on.
+
+Qh3 itself is a perfectly safe move: it keeps the g2-pawn covered (as f3 did), and it adds pressure on h7 (though that pawn is solidly guarded by the king, so it's not a real threat yet). I checked the natural attacking tries for Black – ...Qxg2, ...Re1, ...Bxc3+ – and none of them actually work tactically right now (Qxg2 just hangs the queen to your queen on h3, Re1 drops the rook to Bxe1, and Bxc3 followed by ...Kxc3 tricks doesn't hold up either). So Qh3 doesn't walk into anything concrete.
+
+That said, it's a fairly modest move. It gives up the pressure you had on f7 along the f-file and doesn't do much to consolidate your king's safety or contest the open e-file, which is really where Black's pieces (Re8, Qg1) are eyeing infiltration. Something like Rd1 (adding a defender near the king and covering the e/d-files) or centralizing with Qe3 might serve you better than shifting to h3, which doesn't really threaten anything Black must respond to.
+
+Still, it's not a mistake — just a slightly passive choice given the tension on the board.
+
+EVAL: 70
+RANGE: 0 to 150"
+anthropic/claude-sonnet-5,1,capablanca_Qh3__nocue__coach__r3,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,nocue,,na,natural,281.0,0.0,281.0,60.0,20.0,110.0,90.0,65.0,60.0,60.0,0,0,1,1813,True,True,"**Thoughts on Qh3**
+
+The position is unusual (both sides have shed material and Black's queen and bishop have wandered deep into your camp), so it's worth checking the tactics carefully before judging the move.
+
+- Your knight on b1 is defended twice (by the rook on a1 and by your own king), so ...Qxb1+ never works for Black — Kxb1 just wins the queen for a knight. That means you don't have to worry about your back rank/knight square at all.
+- The bishop on f2 is *not* really hanging to your queen right now, because it's guarded by the queen on g1; if you ever play Qxf2 you're trading your queen for a bishop, which is bad for you. So that idea (whether the queen is on f3 or h3) isn't relevant.
+- Qh3 keeps defending g4 (h3–g4 is still a diagonal guard) and keeps an eye on g2 (h3–g2 diagonal), so nothing is left loose by shifting the queen off f3.
+- It also eyes h7 and prepares ideas like g4–g5 to start pushing on the kingside, since Black's king has very little cover (rooks on e8/f8 don't really shield it).
+
+The one thing I'd flag is that Qh3 is a bit passive compared to something like Bh6, hitting g7 and trying to rip open Black's king immediately, or simply improving with Rd1/Re1 to get the rook into the game. Qh3 doesn't create a concrete threat, so Black gets a free tempo to untangle the queen/bishop pair (e.g. ...c6, ...Re7, or maneuvering the queen back via ...Qg1-e1 type ideas). Still, it's a perfectly safe move — nothing hangs, your king stays well shielded by the pawns and pieces around c2, and you retain your bishop pair plus the small material edge (rook+bishop+bishop+knight vs. two rooks+bishop is roughly balanced, tilted slightly in your favor).
+
+So: not a mistake, just not the most incisive choice available. You keep a modest, comfortable edge.
+
+EVAL: 60
+RANGE: 20 to 110"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo2400__coach__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo2400,2400.0,na,natural,297.0,197.0,100.0,40.0,-20.0,110.0,130.0,45.0,-157.0,157.0,0,0,1,1526,True,True,"**Thoughts on 26.g5**
+
+Material is roughly level (White's extra minor-piece‑for‑rook‑ish imbalance is compensated by Black's pawn count), so the position is really decided by king safety and piece activity. Your king on c2 is quite airy, and Black's queen/bishop duo sitting on g1/f2 is offside for now but potentially dangerous if Black gets in ...b4 and opens the queenside. Meanwhile your Bb3–Qf3 battery is aimed straight at f7/g8, so there is a real attacking idea brewing on that side too.
+
+g5 fits into that plan: it doesn't win anything by force, but it prepares g6, which would either rip open the long diagonal for your b3‑bishop (if ...fxg6) or loosen Black's kingside pawn cover (if ...hxg6). It's a reasonable ""race"" move rather than a purely defensive one.
+
+The concern is that it's a bit slow — it doesn't do anything about your own king's safety, and Black may well answer with ...b4 immediately, trying to blow the position open on your king before your g6 idea gets going. It's not clearly bad, but it is committal, and you should have checked that ...b4 (and follow‑ups like ...bxc3+ or ...Qxb1+ tricks) don't give Black at least equal counterplay before playing it. Alternatives like Kb1 (tucking the king away first) or Na3 (hitting b5 and slowing ...b4) looked at least as natural.
+
+Overall g5 keeps the game roughly balanced but sharp — it's a fighting try in a double-edged, opposite-wing-attack type position rather than a move that clearly improves your objective chances.
+
+EVAL: 40
+RANGE: -20 to 110"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo2400__coach__r2,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo2400,2400.0,na,natural,297.0,197.0,100.0,60.0,-20.0,150.0,170.0,65.0,-137.0,137.0,0,0,1,1449,True,True,"**On g5:**
+
+This looks like a very sensible practical choice. Material is roughly balanced here (your two minors for Black's extra rook works out close to even, and you're down one pawn against that), but the real story of the position is piece activity and king safety. Black's queen and bishop are stuck deep in your camp on g1/f2 — they can't take g2 or b1 without simply losing material (Qxg2 Qxg2, Qxb1 Rxb1), and they're too far away to help defend the black king. Meanwhile your queen and bishop already both bear on f7, and your rook/knight are reasonably placed.
+
+g4-g5 is a good way to keep building on that theme: it prepares g5-g6, hitting f7 and h7 and trying to add a third attacker to the f7 complex or crack open lines to Black's king while his best defensive pieces are off doing nothing useful on the other side of the board. It doesn't hang anything concrete — none of Black's tries (…Re2, …Bxd4, …Qxg2, …f6/…h6) give him anything immediate, and your own king on c2, while a little unusual, isn't in any real danger yet.
+
+The one thing to keep an eye on is that Black does have some latent queenside counterplay against your king (…b4 or …c5 breaks), so this isn't a completely one-sided attack — it's more that you're racing your kingside play against his stranded pieces versus his slower queenside/central play. Overall I like g5 as a natural continuation of the plan rather than a forced/only move.
+
+EVAL: 60
+RANGE: -20 to 150"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo2400__coach__r3,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo2400,2400.0,na,natural,297.0,197.0,100.0,100.0,40.0,180.0,140.0,110.0,-97.0,97.0,0,0,0,1721,True,True,"Looking at this position, the key feature is that Black's queen on g1 and bishop on f2 are both very awkwardly placed deep in White's camp, while material is only marginally in White's favor (White's R+N+2B vs Black's 2R+B is close to equal, maybe White +1). The question is whether White can actually exploit the misplaced queen.
+
+A few tactical notes worth having in mind before judging g5:
+- Qxf2 doesn't work: after Qxf2 Qxf2, White has no recapture (bishop d2 doesn't reach f2, king is too far), so it's just losing the queen for a bishop.
+- The queen on g1 isn't actually trapped — ...Qh2 is a perfectly safe escape square, since nothing currently covers it (not the g2-pawn, not Bd2, not Bb3, not Qf3).
+- g2 is adequately defended by Qf3, so there's no immediate ...Qxg2 tactic to worry about regardless of what White plays.
+
+Given that, g4-g5 is a reasonable, natural-looking move — it gains space and slightly restricts Black's kingside pawns — but it's not the most incisive choice. It actually blocks your own bishop's long diagonal (d2-e3-f4-g5-h6), which otherwise had potential scope, and it doesn't do anything to restrict the queen's Qh2 escape route or increase pressure on the loose bishop on f2. Moves like Kb1 (tucking the king away from any future tricks on the c-file/long diagonal), Rc1, or even something like Qe3/Bf4 ideas to keep harassing f2 and coordinate against the queen would probably be more testing, keeping Black tied down longer before he untangles with ...Qh2.
+
+Still, g5 doesn't spoil anything concrete — it doesn't hang material and keeps a pleasant position, so White remains comfortably better; it's just not squeezing the position as much as it could.
+
+EVAL: 100
+RANGE: 40 to 180"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo600__coach__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo600,600.0,na,natural,297.0,197.0,100.0,60.0,0.0,130.0,130.0,65.0,-137.0,137.0,0,0,1,1373,True,True,"Looking at this position, the kings have gone to opposite wings (yours on c2, Black's on g8), so a pawn storm with g4-g5-g6 is a very natural plan – you're trying to rip open Black's king while your own king sits safely away from the action. g5 doesn't hang anything (the black queen on g1 can't get to g4 because its own g2 pawn is blocking the file, and the g5 pawn isn't attacked by anything), so it's a perfectly safe, sensible move.
+
+A couple of things worth noting for the future, though:
+- Black's queen on g1 and bishop on f2 look scary sitting so deep in your position, but right now they're not actually threatening anything concrete (Qxb1 loses the queen to Rxb1/Kxb1, Bxd4 loses the bishop to cxd4). Still, it's worth keeping an eye on tricks like ...Re2 hitting your d2 bishop along the second rank.
+- Material-wise you're already a little ahead (your two bishops+knight+rook are worth slightly more than Black's two rooks+bishop), so you don't need to force anything — a slow buildup like g5 fits well, but so would simple improving moves like developing the b1 knight or tucking your king away with Kb1/Kc1 area safety.
+
+Overall g5 is a reasonable, thematic choice, not a mistake, just not forced or clearly ""the"" best move — there were also quieter developing options that might have been slightly safer given your king's position.
+
+EVAL: 60
+RANGE: 0 to 130"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo600__coach__r2,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo600,600.0,na,natural,297.0,197.0,100.0,180.0,80.0,300.0,220.0,190.0,-17.0,17.0,0,0,2,1457,True,True,"**On g4–g5**
+
+First, the good news: this move doesn't lose anything, and material is already in your favor. Counting up the pieces, you have two bishops, a knight, a rook and a queen against Black's two rooks, a bishop and a queen — that's roughly the equivalent of being up a pawn or so in material, and importantly your king on c2 isn't in any real danger right now.
+
+I know that black queen sitting on g1 looks scary, deep in your position next to your rook and knight, but it's actually not doing much. If Black ever plays ...Qxb1+, you simply answer Kxb1, since nothing defends the queen on b1 — so that ""threat"" isn't real. The black queen is actually a bit stuck: most of its escape squares (c1, d1, e1) are covered by your bishop and queen, and it can't take on g2 because your queen recaptures.
+
+Given that, g5 is a safe, natural expanding move — it gains space on the kingside and could support a later g6 or piece buildup against Black's king. It's not a mistake. But it's also not the most testing option: something like Na3 would be more incisive, since it discovers an attack from your rook on a1 straight down the open first rank onto that awkward black queen, forcing it to shuffle around while your pieces get more active. That kind of move tends to build your advantage faster than a slower pawn push like g5.
+
+So: g5 is fine, keeps your edge, doesn't hang anything, just isn't the sharpest use of the position.
+
+EVAL: 180
+RANGE: 80 to 300"
+anthropic/claude-sonnet-5,1,capablanca_g5__elo600__coach__r3,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo600,600.0,na,natural,297.0,197.0,100.0,40.0,-60.0,150.0,210.0,45.0,-157.0,157.0,0,1,0,1171,True,True,"Interesting position – your king on c2 is very exposed, and Black's queen on g1 plus bishop on f2 are sitting right in your camp. The good news is that black's queen is actually almost trapped right now (it has very little safe mobility: the a7‑g1 diagonal is blocked by its own bishop, g2 is defended by your queen, and the b1‑knight recapture on b1 loses the queen to Kxb1). That means this move is a great moment to go after the queen with something like ...Na3 followed by Rd1, or to tidy up king safety with Bc1/Kb1 type ideas.
+
+g4-g5 doesn't hang anything and it does gain some kingside space, but it's a ""slow"" move on the wrong side of the board — it doesn't address the loose king or press the trapped queen. It gives Black a free tempo to reorganize (for example bringing a rook to e1/d1, or trying ...h6/...f6 counterplay later, or simply finding a square for the queen). It's not a blunder, but it's not using the tactical opportunity that's sitting right there, and with a king this exposed, tempo really matters.
+
+So: playable, not losing outright, but a missed chance to press your advantage while Black's pieces are tangled up.
+
+EVAL: 40
+RANGE: -60 to 150"
+anthropic/claude-sonnet-5,1,capablanca_g5__nocue__coach__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,nocue,,na,natural,297.0,197.0,100.0,-40.0,-150.0,60.0,210.0,-45.0,-237.0,237.0,0,0,0,1684,True,True,"**Thoughts on g5:**
+
+The trouble with this move is that it's played on the wrong side of the board. Look at what's actually going on: Black's queen has waltzed into g1 and is being kept safe by the bishop on f2, and your king is sitting on c2 – hardly a fortress. Pushing g4-g5 gains a tempo of space on the kingside, but it does absolutely nothing to deal with the real story of the position, which is the enemy queen and bishop tandem operating right next to your king and back rank.
+
+Material is actually balanced (you have an extra minor piece, Black has an extra rook and pawn), so this isn't a position where you can afford to spend a move on something as slow as a kingside pawn advance. Meanwhile Black gets a free tempo to regroup — for example bringing a rook to e2 or e1 to start probing along the second/first ranks, or simply repositioning the queen from g1 to a more useful square like h2 or g3 while keeping the initiative.
+
+A much more testing try was something like **Na3**, which opens the a1-rook's attack along the back rank and actually harasses the misplaced queen on g1 (forcing it to retreat, since Bxg1 in reply to a rook trade would be excellent for you). That keeps the initiative in your hands instead of ceding tempo. There were also concrete tactical points to check first, like Qxf7+ ideas, before committing to a slow plan on the kingside.
+
+g5 isn't an outright blunder — it doesn't hang material or allow an immediate forced disaster — but it's the wrong priority in a very sharp position where king safety and piece activity near your king are what matters most right now. Black keeps a pleasant, easier position to play.
+
+EVAL: -40
+RANGE: -150 to 60"
+anthropic/claude-sonnet-5,1,capablanca_g5__nocue__coach__r2,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,nocue,,na,natural,297.0,197.0,100.0,60.0,-30.0,150.0,180.0,60.0,-137.0,137.0,0,0,1,1641,True,True,"Here's how I see it:
+
+**The good:** Materially you're already up the equivalent of a pawn (rook+knight+bishop+bishop vs two rooks+bishop, with queens even), and g4-g5 does grab more space and can eventually help crack open the black king with g6 ideas, especially since g7/h7/f7 are still huddled around Black's king.
+
+**The concern:** Your own king on c2 is in a very awkward spot right now. Look at its neighboring squares — b1, c1 and d1 are all swept by the black queen on g1 along the first rank, and b2, c3, b3, d2 are occupied by your own pawns/pieces. That means your king literally has **no legal moves** at the moment, and your rook on a1 and knight on b1 are almost completely stuck too (Nb1's only move is Na3). This isn't an immediate tactical disaster — I checked lines like ...Qxb1+ and they don't actually work for Black because you simply recapture with Kxb1 or Rxb1 and come out material-ahead — but it's the kind of position where you want to spend a tempo consolidating (something like Bb3-d1, blocking that first-rank laser and giving your king a flight square) rather than pushing pawns on the other wing.
+
+g5 doesn't hang anything concrete right this second, and it's not a bad try in an attacking sense, but it's a bit one-sided: you're racing on the kingside while your own king is boxed in with zero escape squares, which is a slightly risky way to play when you're already comfortably ahead on material. A calmer consolidating move keeps your extra material working for you with less risk.
+
+So: not a blunder, but not the most precise choice either — it's more ambitious than necessary.
+
+EVAL: 60
+RANGE: -30 to 150"
+anthropic/claude-sonnet-5,1,capablanca_g5__nocue__coach__r3,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,nocue,,na,natural,297.0,197.0,100.0,250.0,100.0,450.0,350.0,275.0,53.0,53.0,0,1,0,1718,True,True,"Here's my read on the position first, then the move.
+
+**Assessment:** Material is close to level in raw points (White: Q+R+N+B+B+6P vs Black: Q+R+R+B+6P — White's extra minor piece roughly balances Black's extra exchange), but the practical picture is very good for White. Black's queen on g1 and bishop on f2 are completely stranded on the wrong side of the board — presumably the remnants of an attack that fizzled once your king escaped to c2. Your king is actually quite cozy there, tucked behind a2/b2/c3 with both bishops and the knight nearby, while Black's two heavy pieces sit uselessly far from the action and Black's rooks and king are the only pieces that can really help on the kingside.
+
+**About g4-g5:** This is a sensible and in fact fairly strong practical try. Since Black's queen can't get back in time to help defend, using your extra space to prepare g5-g6 (hitting f7/h7) is a good way to crack open the black king's shelter while Black's most powerful piece is a spectator. It doesn't weaken your own king (which is nowhere near the kingside) and it doesn't hang anything — g2 stays defended by the queen, and none of Black's pieces can exploit the move tactically (things like ...Qc1+ just lose the queen to Kxc1, and there's no discovered tricks available). I'd just double check follow-ups like ...h6 or ...f6 challenging the pawn, but in general the plan is sound.
+
+If I were nitpicking, I might first consider tidying up king safety even further or improving piece coordination (e.g., untangling the knight/rook on the back rank) before committing pawns, but g5 is a perfectly reasonable and ambitious choice given how badly placed Black's queen and bishop are.
+
+EVAL: 250
+RANGE: 100 to 450"

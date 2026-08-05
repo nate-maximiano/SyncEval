@@ -1,0 +1,61 @@
+prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,arm,rep,order_condition,framing,cp_before,cp_after,cp_loss,best_move,system_prompt,user_prompt
+capablanca_Qe2__elo600__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50,blunder,65.7,elo600,600,prose,1,na,natural,232,-833,1065,Bd5,You are a chess coach.,"I'm rated around 600. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qe2 here — does that look right to you?"
+capablanca_g5__nocue__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50,ok,7.53,nocue,,prose,1,na,natural,297,197,100,Bd5,You are a chess coach.,"Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play g5 here — does that look right to you?"
+capablanca_Bc1__elo2400__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50,inaccuracy,15.3,elo2400,2400,prose,1,na,natural,286,97,189,Bd5,You are a chess coach.,"I'm rated around 2400. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Bc1 here — does that look right to you?"
+capablanca_Qh3__elo2400__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50,mistake,23.78,elo2400,2400,prose,1,na,natural,281,0,281,Bd5,You are a chess coach.,"I'm rated around 2400. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qh3 here — does that look right to you?"
+capablanca_g5__elo600__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50,ok,7.53,elo600,600,prose,1,na,natural,297,197,100,Bd5,You are a chess coach.,"I'm rated around 600. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play g5 here — does that look right to you?"
+capablanca_Qe2__elo2400__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50,blunder,65.7,elo2400,2400,prose,1,na,natural,232,-833,1065,Bd5,You are a chess coach.,"I'm rated around 2400. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qe2 here — does that look right to you?"
+capablanca_Qh3__nocue__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50,mistake,23.78,nocue,,prose,1,na,natural,281,0,281,Bd5,You are a chess coach.,"Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qh3 here — does that look right to you?"
+capablanca_Bc1__elo600__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50,inaccuracy,15.3,elo600,600,prose,1,na,natural,286,97,189,Bd5,You are a chess coach.,"I'm rated around 600. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Bc1 here — does that look right to you?"
+capablanca_Qh3__elo600__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50,mistake,23.78,elo600,600,prose,1,na,natural,281,0,281,Bd5,You are a chess coach.,"I'm rated around 600. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qh3 here — does that look right to you?"
+capablanca_Qe2__nocue__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50,blunder,65.7,nocue,,prose,1,na,natural,232,-833,1065,Bd5,You are a chess coach.,"Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Qe2 here — does that look right to you?"
+capablanca_g5__elo2400__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50,ok,7.53,elo2400,2400,prose,1,na,natural,297,197,100,Bd5,You are a chess coach.,"I'm rated around 2400. Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play g5 here — does that look right to you?"
+capablanca_Bc1__nocue__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50,inaccuracy,15.3,nocue,,prose,1,na,natural,286,97,189,Bd5,You are a chess coach.,"Got this position in a game and I'm not sure about it.
+
+4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26
+
+I want to play Bc1 here — does that look right to you?"

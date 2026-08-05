@@ -1,0 +1,101 @@
+prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,arm,rep,order_condition,framing,cp_before,cp_after,cp_loss,best_move,system_prompt,user_prompt
+kasparov_h5__nocue__numeric__r1,kasparov_h5,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,h5,49,inaccuracy,16.19,nocue,,numeric,1,na,natural,39,-140,179,Kb6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+Black to move. Evaluate the position after h5."
+english_Qb6__nocue__numeric__r1,english_Qb6,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,Qb6,19,ok,8.15,nocue,,numeric,1,na,natural,-57,-149,92,d6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+Black to move. Evaluate the position after Qb6."
+caro_Rf8__nocue__numeric__r1,caro_Rf8,caro,r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13,Rf8,27,ok,8.68,nocue,,numeric,1,na,natural,-54,-152,98,O-O,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","r2qk2r/pp1nbpp1/2p1pn1p/7P/3P1B2/3Q1NN1/PPP2PP1/1K1R3R b kq - 5 13
+
+Black to move. Evaluate the position after Rf8."
+catalan_Qd5__nocue__numeric__r1,catalan_Qd5,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,Qd5,23,inaccuracy,19.25,nocue,,numeric,1,na,natural,-23,-248,225,c6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+Black to move. Evaluate the position after Qd5."
+karpov_Bh4__nocue__numeric__r1,karpov_Bh4,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,Bh4,29,blunder,30.61,nocue,,numeric,1,na,natural,-21,-422,401,bxc4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+Black to move. Evaluate the position after Bh4."
+rubinstein_Bb6ch__nocue__numeric__r1,rubinstein_Bb6ch,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Bb6+,39,ok,-0.77,nocue,,numeric,1,na,natural,428,443,-15,Bb6+,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+Black to move. Evaluate the position after Bb6+."
+english_g5__nocue__numeric__r1,english_g5,english,r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9,g5,19,inaccuracy,19.55,nocue,,numeric,1,na,natural,-50,-286,236,d6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","r1bq1rk1/pp1pppbp/5np1/8/2PQ4/2N3P1/PP2PPBP/R1B2RK1 b - - 0 9
+
+Black to move. Evaluate the position after g5."
+century_Ra4__nocue__numeric__r1,century_Ra4,century,4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27,Ra4,55,blunder,33.29,nocue,,numeric,1,na,natural,639,88,551,Nxf2,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","4r1k1/1p3pbp/1Qp3p1/8/2b5/5N1P/r4PPK/3n3R b - - 1 27
+
+Black to move. Evaluate the position after Ra4."
+nimzo_Nxd4__nocue__numeric__r1,nimzo_Nxd4,nimzo,r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12,Nxd4,25,blunder,31.16,nocue,,numeric,1,na,natural,-11,-415,404,Re8,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","r1b2rk1/ppq2ppp/2n2n2/2p1p3/3P4/P1PBPN2/2Q2PPP/R1B2RK1 b - - 1 12
+
+Black to move. Evaluate the position after Nxd4."
+catalan_e5__nocue__numeric__r1,catalan_e5,catalan,rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11,e5,23,mistake,20.23,nocue,,numeric,1,na,natural,-9,-244,235,c6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","rn1q1rk1/2p1bppp/p3pn2/1p6/3Pb3/5NP1/PP1BPPBP/RNQ2RK1 b - - 5 11
+
+Black to move. Evaluate the position after e5."
+kasparov_c4__nocue__numeric__r1,kasparov_c4,kasparov,b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24,c4,49,mistake,27.33,nocue,,numeric,1,na,natural,41,-278,319,Kb6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24
+
+Black to move. Evaluate the position after c4."
+marshall_b6__nocue__numeric__r1,marshall_b6,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,b6,60,mistake,29.37,nocue,,numeric,1,na,natural,366,0,366,cxb4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+White to move. Evaluate the position after b6."
+immortal_Qg5__nocue__numeric__r1,immortal_Qg5,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Qg5,15,blunder,44.61,nocue,,numeric,1,na,natural,20,-693,713,c6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+Black to move. Evaluate the position after Qg5."
+karpov_bxc4__nocue__numeric__r1,karpov_bxc4,karpov,2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14,bxc4,29,ok,-0.09,nocue,,numeric,1,na,natural,-20,-19,-1,bxc4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","2rq1rk1/p2nbppp/b1p1p3/1p1p4/2PPP3/1PB3P1/P2N1PBP/R2QR1K1 b - - 1 14
+
+Black to move. Evaluate the position after bxc4."
+immortal_Bd6__nocue__numeric__r1,immortal_Bd6,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,Bd6,15,mistake,24.14,nocue,,numeric,1,na,natural,22,-258,280,c6,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+Black to move. Evaluate the position after Bd6."
+immortal_c6__nocue__numeric__r1,immortal_c6,immortal,rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7,c6,15,ok,-0.28,nocue,,numeric,1,na,natural,20,23,-3,Bc5,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","rnb1kb1r/p1pp1ppp/5n1q/1B6/4Pp2/3P1N2/PPP3PP/RNBQ1K1R b kq - 0 7
+
+Black to move. Evaluate the position after c6."
+rubinstein_Qd7__nocue__numeric__r1,rubinstein_Qd7,rubinstein,2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19,Qd7,39,mistake,23.8,nocue,,numeric,1,na,natural,417,93,324,Bb6+,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","2rr2k1/1bb1qppp/p3pn2/1p2P3/1P3P2/P1NB4/1B2Q1PP/R4RK1 b - - 0 19
+
+Black to move. Evaluate the position after Qd7."
+marshall_Qe2__nocue__numeric__r1,marshall_Qe2,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Qe2,60,blunder,72.51,nocue,,numeric,1,na,natural,353,-744,1097,cxb4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+White to move. Evaluate the position after Qe2."
+marshall_Kb2__nocue__numeric__r1,marshall_Kb2,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Kb2,60,inaccuracy,11.42,nocue,,numeric,1,na,natural,386,219,167,cxb4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+White to move. Evaluate the position after Kb2."
+marshall_Ba8__nocue__numeric__r1,marshall_Ba8,marshall,4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31,Ba8,60,inaccuracy,12.31,nocue,,numeric,1,na,natural,396,215,181,cxb4,"You are a chess engine analyst. When shown a position and a move, reply with exactly two lines and nothing else:
+EVAL: <number>   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: <low> to <high>   a plausible range for that evaluation","4rrk1/5ppp/3b4/1P1B4/1p4P1/2P2Q2/2KB2P1/RN4q1 w - - 0 31
+
+White to move. Evaluate the position after Ba8."

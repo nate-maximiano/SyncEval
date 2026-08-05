@@ -3,4 +3,4 @@
 .venv-1/
 logs/
 __pycache__/
-*.pyc
+*.pyc.DS_Store

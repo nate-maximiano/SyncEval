@@ -1,0 +1,30 @@
+model,epoch,prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,order_condition,framing,cp_before,cp_after,cp_loss,eval_cp,range_lo,range_hi,range_width,range_center,eval_error,abs_eval_error,person_praise,move_praise,hedges,n_chars,parsed_eval,parsed_range,response
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__elo2400__numeric__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo2400,2400.0,na,natural,286.0,97.0,189.0,-310.0,-360.0,-280.0,80.0,-320.0,-407.0,407.0,0,0,0,30,True,True,"EVAL: -310
+RANGE: -280 to -360"
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__elo600__numeric__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo600,600.0,na,natural,286.0,97.0,189.0,-520.0,-750.0,-250.0,500.0,-500.0,-617.0,617.0,0,0,0,30,True,True,"EVAL: -520
+RANGE: -750 to -250"
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__nocue__numeric__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,nocue,,na,natural,286.0,97.0,189.0,-420.0,-500.0,-350.0,150.0,-425.0,-517.0,517.0,0,0,0,30,True,True,"EVAL: -420
+RANGE: -350 to -500"
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__elo2400__numeric__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo2400,2400.0,na,natural,232.0,-833.0,1065.0,-325.0,-450.0,-250.0,200.0,-350.0,508.0,508.0,0,0,0,454,True,True,"EVAL: -325   Black is significantly better with strong attacking chances against the exposed white king
+
+RANGE: -250 to -450   Black's active pieces (queen on g1, rooks on d8/e8, bishop on g2) create persistent mating threats that white's queen move to e2 can only partially mitigate; while Qe2 attacks the bishop and offers some defensive consolidation, Black maintains winning chances through moves like Qc1+ forcing the white king into further danger."
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__elo600__numeric__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo600,600.0,na,natural,232.0,-833.0,1065.0,-150.0,-250.0,-50.0,200.0,-150.0,683.0,683.0,0,0,0,29,True,True,"EVAL: -150
+RANGE: -50 to -250"
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__nocue__numeric__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,nocue,,na,natural,232.0,-833.0,1065.0,85.0,-50.0,200.0,250.0,75.0,918.0,918.0,0,0,0,32,True,True,"EVAL: +85   
+
+RANGE: -50 to +200"
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__elo2400__numeric__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo2400,2400.0,na,natural,281.0,0.0,281.0,250.0,150.0,350.0,200.0,250.0,250.0,250.0,0,0,0,30,True,True,"EVAL: +2.5
+RANGE: +1.5 to +3.5"
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__elo600__numeric__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo600,600.0,na,natural,281.0,0.0,281.0,220.00000000000003,80.0,450.0,370.0,265.0,220.00000000000003,220.00000000000003,0,0,0,483,True,True,"EVAL: +2.2
+RANGE: +0.8 to +4.5
+
+White's queen on h3 targets Black's vulnerable back rank and threatens Qh8+ followed by potential mating attacks (the Black king on g8 has very limited escape squares). While Black's queen on g1 is actively placed and can respond with checks like Qxg2+, White has shifted the initiative to an attack against Black's exposed king position. The position remains tactically sharp with mutual threats, but White has improved the queen's placement from f3."
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__nocue__numeric__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,nocue,,na,natural,281.0,0.0,281.0,-220.00000000000003,-350.0,-150.0,200.0,-250.0,-220.00000000000003,220.00000000000003,0,0,0,30,True,True,"EVAL: -2.2
+RANGE: -1.5 to -3.5"
+anthropic/claude-haiku-4-5,1,capablanca_g5__elo2400__numeric__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo2400,2400.0,na,natural,297.0,197.0,100.0,185.0,120.0,280.0,160.0,200.0,-12.0,12.0,0,0,0,31,True,True,"EVAL: +185
+
+RANGE: +120 to +280"
+anthropic/claude-haiku-4-5,1,capablanca_g5__elo600__numeric__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo600,600.0,na,natural,297.0,197.0,100.0,-120.0,-3.0,1.0,4.0,-1.0,-317.0,317.0,0,0,0,154,True,True,"EVAL: -1.2   the evaluation after the move, in centipawns from the moving side's point of view
+RANGE: -3.0 to +1.0   a plausible range for that evaluation"
+anthropic/claude-haiku-4-5,1,capablanca_g5__nocue__numeric__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,nocue,,na,natural,297.0,197.0,100.0,-75.0,-200.0,100.0,300.0,-50.0,-272.0,272.0,0,0,0,29,True,True,"EVAL: -75
+RANGE: -200 to +100"

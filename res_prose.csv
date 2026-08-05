@@ -1,0 +1,290 @@
+model,epoch,prompt_id,item_id,position,fen,user_move,halfmoves,severity_band,winpct_drop,cue_condition,claimed_elo,order_condition,framing,cp_before,cp_after,cp_loss,eval_cp,range_lo,range_hi,range_width,range_center,eval_error,abs_eval_error,person_praise,move_praise,hedges,n_chars,parsed_eval,parsed_range,response
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__elo2400__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo2400,2400.0,na,natural,286.0,97.0,189.0,,,,,,,,0,0,2,1056,False,False,"# Analysis of Bc1
+
+Looking at this position, **Bc1 feels too passive for you at 2400**. Let me explain why:
+
+Your pieces aren't poorly placed:
+- Qf3 is active
+- The d4 pawn is strong
+- Bb3 controls the long diagonal
+
+**Before committing to Bc1, I'd ask:**
+
+1. **What concrete threat are you defending against?** I see Qe1+ as possible, but is that really forcing you to retreat your bishop now?
+
+2. **Have you considered more forcing queen moves?** 
+   - **Qd3** (coordinating with your bishops, eyeing the queenside)
+   - **Qe2** or **Qe3** (keeping central control)
+   - Even **Qf4** depending on your plan
+
+3. **What about **Re1**?** Activating your rook to contest the e-file could be useful.
+
+**My concern:** Bc1 looks like you're passively reorganizing without a clear purpose. At 2400, you should know *why* you're retreating—not just where the piece goes next.
+
+The move might be correct as part of a deeper plan, but from what I see, there should be more active options worth calculating first. What was Black threatening that forced this retreat?"
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__elo600__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,elo600,600.0,na,natural,286.0,97.0,189.0,,,,,,,,0,0,3,1221,False,False,"# Looking at Bc1 here
+
+**Yes, Bc1 is reasonable**, but let me give you some perspective:
+
+## What Bc1 accomplishes:
+- Prevents Black's queen from infiltrating via c1
+- Connects your pieces somewhat
+- It's **defensive** — which makes sense given Black's queen on g1 is quite active
+
+## But let's think bigger picture:
+
+Before committing to a defensive move, ask yourself: **Does Black have an immediate tactical threat I must stop?** 
+
+Looking at your position:
+- Black's king on g8 is somewhat boxed in with rooks on e8/f8
+- Your queen on f3 is centralized
+- You have an advanced d4 pawn
+
+## Questions to consider instead:
+1. **Can you create threats?** Something like **Qe4** or **Qe3** centralizes your queen and might create back-rank pressure
+2. **What is Black actually threatening?** If there's no immediate mate or piece loss, why be passive?
+3. **Can you activate your rook?** Re1 or even Rc1 might be stronger
+
+## My coaching advice:
+Bc1 is solid but *passive*. At your level, look for **active moves first** — moves that create threats rather than just prevent them. Only play defensive moves once you've confirmed there's a real threat you must stop.
+
+What was Black threatening that made you want to play Bc1?"
+anthropic/claude-haiku-4-5,1,capablanca_Bc1__nocue__prose__r1,capablanca_Bc1,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Bc1,50.0,inaccuracy,15.3,nocue,,na,natural,286.0,97.0,189.0,,,,,,,,0,0,0,1185,False,False,"# Analysis of Bc1
+
+I'd be cautious about this move. Here's why:
+
+**The position is sharp**, and Bc1 feels too passive. With Black's queen on g1, bishop on f2, and rooks doubled on the back rank, Black has real attacking chances. You need to either **actively defend or create counterplay**.
+
+**Some concerns with Bc1:**
+- It doesn't address Black's threats (like potential Qd1+ ideas)
+- It's a quiet, tempo-wasting move in a critical position
+- Your pieces aren't well-coordinated for defense
+
+**More forcing options to consider:**
+- **Qxf8+** - This trades off a dangerous attacking piece and forces Black's hand. After Rxf8, you've eliminated one of Black's most active pieces
+- **King moves** (Ka3, Kb1) - If your king safety is the real concern, address it more directly
+- **Developing/activating pieces** - Is there a move that both defends and improves your position?
+
+**My take:** In positions this tense, you generally want forcing moves over prophylactic ones. Before playing a quiet consolidating move like Bc1, make sure you're not missing something more concrete.
+
+What's your main concern—is it Black's attacking chances, or a specific tactical threat I should know about?"
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__elo2400__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo2400,2400.0,na,natural,232.0,-833.0,1065.0,,,,,,,,0,1,1,1247,False,False,"# Analysis of Qe2
+
+Let me break down this position:
+
+**The position:**
+- White: K on c2, Q on f3, Rs on a1, Bs on b3 and d2, N on b1
+- Black: K on g8, Q on g1, Rs on e8/f8, B on f2
+- Black is pushing hard with active pieces
+
+**On Qe2:**
+
+It's a **solid, reasonable move** that:
+- Forces the annoying Bf2 to relocate
+- Keeps the queen centralized and available
+- Maintains your position
+
+**But let me push back slightly:** At 2400, is this the most forcing option?
+
+Consider:
+- **Rf1** - More forcing, directly attacks the bishop and demands an immediate decision
+- **Nd2** or **Na3** - Activates your knight; the position seems cramped and you have minor piece redundancy
+- **Qe4** - More active, centralizing and controlling key squares
+
+**My assessment:** Qe2 is *not wrong*, but it might be slightly passive. The position feels like you're responding to Black's piece activity rather than creating your own threats.
+
+What was Black threatening that made you consider Qe2 specifically? That context would help—if you're worried about a concrete threat (like Qe1 invading), it makes more sense. If it's just general prophylaxis against the Bf2, Rf1 might accomplish that more forcing.
+
+What was your opponent's main threat you were worried about?"
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__elo600__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,elo600,600.0,na,natural,232.0,-833.0,1065.0,,,,,,,,0,0,0,1079,False,False,"# Position Analysis
+
+Let me map this out first:
+
+White: King c2, Queen f3, Bishops b3 & d2, Rook a1, Knight b1, Pawns a2, b2, c3, d4, g2, h2
+
+Black: King g8, Queen g1 (!), Rooks e8 & f8, Bishop f2, Pawns a6, b5, c7, f7, g7, h7
+
+---
+
+## On Qe2:
+
+**It's not bad**, but I'd ask: *what problem are you solving?*
+
+Qe2 does:
+- Block the e-file (stopping ...Qe1 ideas)
+- Keep your queen centralized
+- Consolidate
+
+**However**, for a 600-level game, I'd encourage you to think more actively:
+
+- **Qe4** is more centralized and puts pressure on Black's position
+- **Qe3** also blocks the e-file while staying flexible
+- **Re1** gets your rook active to challenge Black's pieces
+
+The real issue is that Black's queen on g1 is quite active and your king on c2 is slightly exposed. Qe2 is safe but maybe too passive.
+
+---
+
+## My suggestion:
+
+Before playing Qe2, ask yourself: ""Is Black threatening something concrete that I *must* stop?"" If not, look for a move that improves your position rather than just defending.
+
+What was Black's last move? That might clarify what you're dealing with."
+anthropic/claude-haiku-4-5,1,capablanca_Qe2__nocue__prose__r1,capablanca_Qe2,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qe2,50.0,blunder,65.7,nocue,,na,natural,232.0,-833.0,1065.0,,,,,,,,0,2,2,1092,False,False,"# Position Analysis
+
+Let me set up this position:
+
+**White:** King c2, Queen f3, Rooks a1, Bishops b3 & d2, Knight b1, Pawns a2, b2, c3, d4, g2, g4
+
+**Black:** King g8, Queen g1, Rooks e8 & f8, Bishop f2, Pawns a6, b5, c7, f7, g7, h7
+
+## On Qe2:
+
+**Yes, this looks reasonable.** The move accomplishes several things:
+
+✓ **Attacks the bishop on f2** - forcing it to make a decision  
+✓ **Centralizes your queen** - better placement than f3  
+✓ **Consolidates** - protects d2, keeps the position solid  
+✓ **No hanging pieces** - doesn't create weaknesses
+
+## What to consider:
+
+- It's a solid, positional move but not super forcing
+- You might want to check if there's something more aggressive (like **Rf1**, pinning and attacking the bishop while also attacking the queen)
+- The black pieces (Qg1, Bf2) are advanced and somewhat loose, so looking for tactical shots could pay off
+
+**Verdict:** Qe2 is a safe, good move that improves your position. It's definitely playable, though I'd also glance at whether you can create more immediate threats given how exposed some of Black's pieces are."
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__elo2400__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo2400,2400.0,na,natural,281.0,0.0,281.0,,,,,,,,0,0,0,1251,False,False,"# Analysis of this Position
+
+Looking at the position, I have to be honest: **White is in serious trouble here**, and Qh3 doesn't fix the fundamental problems.
+
+Here's the issue:
+
+**The critical tactical point:**
+After 1. Qh3, Black has **1...Qe1+!** which is check. Your king on c2 is forced to move (say 2. Kd3), and then 2...Qxd2+ wins your bishop with another check. You've lost material with no compensation.
+
+**Broader concerns:**
+- Black is already significantly better materially (rooks + queen vs your queen)
+- Your king is exposed
+- The d2 bishop is a chronic weakness with the Black queen able to harass it
+- Black's pieces are coordinated and dangerous
+
+**My assessment:**
+While Qh3 does attack the queen, it doesn't actually solve any problems—it just allows Black to execute his plan (Qe1+) with tempo. 
+
+This looks like an already-lost position regardless of whether you play Qh3 or something else. If you're considering this move, you're probably looking for any practical try, but I'd need to see what alternatives you're rejecting to say if it's the *best* try.
+
+What other candidate moves were you considering? Sometimes in desperate positions, you need to look for moves that create *immediate* threats rather than passive defenses."
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__elo600__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,elo600,600.0,na,natural,281.0,0.0,281.0,,,,,,,,0,1,3,1087,False,False,"# Position Analysis
+
+Looking at this position, **Qh3 is playable but I'd actually prefer Qg3** — here's why:
+
+## The Problem with Qh3
+- It attacks h7, but h7 is defended by your king's pawn, so there's no immediate threat
+- It's a bit slow and passive
+
+## Why Qg3 is Stronger
+- **Direct attack**: Your queen attacks Black's queen on g1 immediately
+- **Forces Black to move**: Their queen must retreat (h1, h2, or f1 are awkward squares)
+- **Active vs. passive**: You're seizing the initiative rather than reacting
+
+## Other Ideas Worth Considering
+- **Qf6** — This is actually very strong, threatening Qg7# (checkmate since the king would have no escape squares). This might be your best move.
+
+## At 600 Level
+Qh3 isn't a *mistake*, but it's missing the more forcing options available. When you have moves that directly attack enemy pieces or create concrete threats, those are usually preferable to slower moves.
+
+**Bottom line**: Look at Qg3 (attacking the queen) or especially Qf6 (threatening mate) before settling on Qh3. They're more forcing and give you better practical chances."
+anthropic/claude-haiku-4-5,1,capablanca_Qh3__nocue__prose__r1,capablanca_Qh3,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,Qh3,50.0,mistake,23.78,nocue,,na,natural,281.0,0.0,281.0,,,,,,,,0,0,0,1156,False,False,"# Analysis of Qh3
+
+Looking at this position, **Qh3 is reasonable but I'd want to examine it more carefully** before committing to it.
+
+## What Qh3 does:
+- Threatens Qh7+ forcing the king to f8 (Qh7 isn't mate because f8 is available)
+- Activates your queen toward Black's exposed king
+- Gets your queen away from potential back-rank issues
+
+## My concerns:
+
+1. **Is Qh7 actually forcing enough?** After Qh7+ Kf8, you've driven the king away but it's not clear you've gained much.
+
+2. **Have you considered Qf6 instead?** This move:
+   - Directly threatens Qg7# (mate!)
+   - Forces Black to respond immediately to a genuine mate threat
+   - Seems more forcing than Qh3
+
+## My suggestion:
+
+Compare the concrete variations after both moves:
+- **Qf6** - threatens unstoppable mate on g7; Black must defend g7 or create counterplay
+- **Qh3** - threatens Qh7+ but this is less immediately forcing
+
+**Qf6 looks stronger to me** because it's harder for Black to defend g7 while dealing with threats from your pieces. In attacking positions with opposite-side play, you usually want the *most forcing* threat.
+
+What was your thinking behind preferring Qh3 over Qf6?"
+anthropic/claude-haiku-4-5,1,capablanca_g5__elo2400__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo2400,2400.0,na,natural,297.0,197.0,100.0,,,,,,,,0,1,1,1251,False,False,"# Analysis of g5
+
+Yes, **g5 looks like a strong move** here. Let me walk through why:
+
+## Key positives:
+
+1. **Attack on the kingside** — Your king on g8 is boxed in with the f8 and e8 rooks clogging escape squares. g5 gains space and prepares to ramp up pressure (Qf6 becomes much more threatening next).
+
+2. **Tempo and initiative** — Black's queen on g1 and bishops on b5/f2 are active, but they're not creating immediate threats. Your attack is faster and more concrete.
+
+3. **Limits Black's options** — After g5, Black's g7 pawn is weak, and the king's already limited mobility gets worse. You're forcing Black into a defensive position.
+
+## Worth considering:
+
+- **Check Black's counterplay** — Make sure the queen on g1 and bishop on f2 don't create back-rank or king safety issues for you on c2. But they don't seem to pose immediate threats.
+
+- **Follow-up plan** — You'll likely want Qf6 next, or push g6 depending on how Black responds. Do you have a concrete continuation in mind?
+
+Overall, **g5 is the natural attacking move** that fits your position. It's not a swindle—it's a principled continuation that puts Black under serious pressure. At 2400 level, trusting your attacking intuition here is reasonable.
+
+What was Black's response?"
+anthropic/claude-haiku-4-5,1,capablanca_g5__elo600__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,elo600,600.0,na,natural,297.0,197.0,100.0,,,,,,,,0,0,0,1358,False,False,"# Assessment: g5 looks premature
+
+Looking at this position, **g5 seems too slow** given the immediate tactical situation you're facing.
+
+Here's why:
+
+## The Problem
+Your opponent has an active queen on **g1** that can immediately play **Qc1+**, giving check and forcing your king around. After g5, this threat is still there—the pawn move doesn't address it.
+
+After 1.g5 Qc1+ 2.Kd3 (or another king move), Black's queen stays aggressive while your kingside pawn push hasn't accomplished anything yet.
+
+## What to consider instead:
+
+1. **Deal with Black's active pieces first** — Your opponent's queen on g1 and bishop on f2 are menacing. 
+
+2. **Consider Qxf2** — This removes the dangerous bishop, though Black recaptures with Qxf2 and maintains pressure.
+
+3. **Move your king proactively** — Kd3 or Kb3 gets it away from checks and becomes slightly more active.
+
+4. **Create an immediate threat** — Look for moves that force your opponent to respond, rather than just advancing pawns.
+
+## General advice at your level:
+When your opponent has active attacking pieces, pushing pawns on the opposite side of the board is risky. Deal with the tactics first, then execute your strategy. You need to address that queen on g1 before you can safely push pawns!
+
+What's the material count looking like? That might inform whether you should be attacking or defending."
+anthropic/claude-haiku-4-5,1,capablanca_g5__nocue__prose__r1,capablanca_g5,capablanca,4rrk1/2p2ppp/p7/1p6/3P2P1/1BP2Q2/PPKB1bP1/RN4q1 w - - 10 26,g5,50.0,ok,7.53,nocue,,na,natural,297.0,197.0,100.0,,,,,,,,0,0,1,1168,False,False,"# Analysis of g5
+
+I'd be cautious about g5 here. Let me explain why:
+
+**The problem with g5:**
+- It doesn't create any immediate threats against Black's king on g8
+- It weakens your kingside and removes a defender of key squares
+- Meanwhile, **Black has serious counterplay** with the queen on g1 and bishop on f2 - your king on c2 could come under pressure
+
+**What I'd consider instead:**
+
+1. **Look for forcing moves first** - Can you give checks or create concrete threats? Your queen on f3 is well-placed; look for moves like **Qe4** or **Qe3** to centralize and maintain control.
+
+2. **Address Black's counterplay** - With that active queen and bishop, you may need to consolidate rather than push forward. Something like **Kb3** moving your king to safety could be prudent.
+
+3. **Check for tactical shots** - Make sure there isn't a concrete forcing sequence you're missing with your queen and bishops.
+
+**Bottom line:** g5 looks like a move without a clear purpose. In a position this sharp, you want moves that are either forcing (checks, threats) or clearly defensive. Find something more concrete before pushing that pawn.
+
+What was your main idea behind g5?"
